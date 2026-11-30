@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">퀴~즈</string>
+    <string name="subtitle">자격증 문제로 끄는 알람</string>
+    <string name="my_alarms">내 알람</string>
+    <string name="empty_alarms">오른쪽 아래 버튼으로 알람을 추가하세요.</string>
+    <string name="add_alarm">알람 추가</string>
+    <string name="edit_alarm">알람 설정</string>
+    <string name="back">뒤로</string>
+    <string name="save">저장</string>
+    <string name="delete">삭제</string>
+    <string name="am_label">오전</string>
+    <string name="pm_label">오후</string>
+    <string name="sound">알람음</string>
+    <string name="domain">도메인</string>
+    <string name="history">한국사</string>
+    <string name="toeic">TOEIC</string>
+    <string name="license">운전면허</string>
+    <string name="question_count">문제 수</string>
+    <string name="target_accuracy">목표 정답률</string>
+    <string name="repeat">반복</string>
+    <string name="once">한 번</string>
+    <string name="daily">매일</string>
+    <string name="weekdays">요일</string>
+    <string name="ringing">알람이 울리는 중</string>
+    <string name="next">다음</string>
+    <string name="retry_wrong">오답 다시 풀기</string>
+    <string name="confirm">확인</string>
+    <string name="pick_choice">보기를 선택하세요.</string>
+    <string name="need_accuracy">목표 정답률을 달성해야 알람이 꺼집니다.</string>
+    <string name="pick_day">요일을 하나 이상 선택하세요.</string>
+    <string name="exact_alarm_needed">정확한 알람 권한을 허용해 주세요.</string>
+    <string name="delete_title">알람 삭제</string>
+    <string name="delete_message">이 알람을 삭제할까요?</string>
+    <string name="cancel">취소</string>
+    <string name="fire_now_title">지금 알람 울리기</string>
+    <string name="fire_now_message">설정한 문제가 바로 나오고 알람음이 재생됩니다. 시연할 때 사용하세요.</string>
+    <string name="fire_now">울리기</string>
+    <string name="no_questions">이 도메인에 문제가 없습니다.</string>
+    <string name="notification_text">문제를 풀어 알람을 끄세요.</string>
+    <string name="channel_name">알람</string>
+    <string name="channel_desc">퀴즈 알람이 울릴 때 표시합니다.</string>
+</resources>
