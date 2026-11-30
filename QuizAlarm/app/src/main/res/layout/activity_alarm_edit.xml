@@ -117,20 +117,12 @@
                     android:textSize="14sp" />
 
                 <com.google.android.material.button.MaterialButtonToggleGroup
-                    android:id="@+id/domainGroup"
+                    android:id="@+id/domainGroupTop"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    app:selectionRequired="true"
+                    app:selectionRequired="false"
                     app:singleSelection="true">
-
-                    <com.google.android.material.button.MaterialButton
-                        android:id="@+id/domainHistory"
-                        style="@style/SegmentButton"
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="@string/history" />
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/domainToeic"
@@ -138,7 +130,26 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="@string/toeic" />
+                        android:text="@string/toeic"
+                        android:textSize="12sp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/domainHistory"
+                        style="@style/SegmentButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/history"
+                        android:textSize="12sp" />
+                </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                <com.google.android.material.button.MaterialButtonToggleGroup
+                    android:id="@+id/domainGroupBottom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:selectionRequired="false"
+                    app:singleSelection="true">
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/domainLicense"
@@ -146,7 +157,17 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="@string/license" />
+                        android:text="@string/license"
+                        android:textSize="12sp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/domainEngineer"
+                        style="@style/SegmentButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/engineer"
+                        android:textSize="12sp" />
                 </com.google.android.material.button.MaterialButtonToggleGroup>
 
                 <LinearLayout

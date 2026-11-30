@@ -60,9 +60,11 @@ public class AlarmEditActivity extends AppCompatActivity {
     private TextView countValue;
     private TextView accuracyValue;
     private TextView hintText;
-    private MaterialButtonToggleGroup domainGroup;
+    private MaterialButtonToggleGroup domainGroupTop;
+    private MaterialButtonToggleGroup domainGroupBottom;
     private MaterialButtonToggleGroup repeatGroup;
     private MaterialButtonToggleGroup dayGroup;
+    private boolean domainSync;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -82,7 +84,8 @@ public class AlarmEditActivity extends AppCompatActivity {
         countValue = findViewById(R.id.countValue);
         accuracyValue = findViewById(R.id.accuracyValue);
         hintText = findViewById(R.id.hintText);
-        domainGroup = findViewById(R.id.domainGroup);
+        domainGroupTop = findViewById(R.id.domainGroupTop);
+        domainGroupBottom = findViewById(R.id.domainGroupBottom);
         repeatGroup = findViewById(R.id.repeatGroup);
         dayGroup = findViewById(R.id.dayGroup);
     }
@@ -118,13 +121,19 @@ public class AlarmEditActivity extends AppCompatActivity {
         countSeek.setProgress(questionCount - 1);
         accuracySeek.setProgress(targetAccuracy / 10 - 1);
 
+        domainSync = true;
+        domainGroupTop.clearChecked();
+        domainGroupBottom.clearChecked();
         if (Domain.TOEIC.equals(domain)) {
-            domainGroup.check(R.id.domainToeic);
+            domainGroupTop.check(R.id.domainToeic);
         } else if (Domain.LICENSE.equals(domain)) {
-            domainGroup.check(R.id.domainLicense);
+            domainGroupBottom.check(R.id.domainLicense);
+        } else if (Domain.ENGINEER.equals(domain)) {
+            domainGroupBottom.check(R.id.domainEngineer);
         } else {
-            domainGroup.check(R.id.domainHistory);
+            domainGroupTop.check(R.id.domainHistory);
         }
+        domainSync = false;
         if (Alarm.ONCE.equals(repeatType)) {
             repeatGroup.check(R.id.repeatOnce);
         } else if (Alarm.DAYS.equals(repeatType)) {
@@ -156,19 +165,8 @@ public class AlarmEditActivity extends AppCompatActivity {
                 minute,
                 true).show());
         findViewById(R.id.soundRow).setOnClickListener(v -> pickSound());
-        domainGroup.addOnButtonCheckedListener((group, checkedId, isChecked) -> {
-            if (!isChecked) {
-                return;
-            }
-            if (checkedId == R.id.domainToeic) {
-                domain = Domain.TOEIC;
-            } else if (checkedId == R.id.domainLicense) {
-                domain = Domain.LICENSE;
-            } else {
-                domain = Domain.HISTORY;
-            }
-            updateHint();
-        });
+        domainGroupTop.addOnButtonCheckedListener(this::onDomainChecked);
+        domainGroupBottom.addOnButtonCheckedListener(this::onDomainChecked);
         repeatGroup.addOnButtonCheckedListener((group, checkedId, isChecked) -> {
             if (!isChecked) {
                 return;
@@ -216,6 +214,38 @@ public class AlarmEditActivity extends AppCompatActivity {
         });
         findViewById(R.id.saveButton).setOnClickListener(v -> save());
         findViewById(R.id.deleteButton).setOnClickListener(v -> confirmDelete());
+    }
+
+    private void onDomainChecked(MaterialButtonToggleGroup source, int checkedId, boolean isChecked) {
+        if (domainSync) {
+            return;
+        }
+        if (!isChecked) {
+            if (domainGroupTop.getCheckedButtonId() == View.NO_ID
+                    && domainGroupBottom.getCheckedButtonId() == View.NO_ID) {
+                domainSync = true;
+                source.check(checkedId);
+                domainSync = false;
+            }
+            return;
+        }
+        domainSync = true;
+        if (source == domainGroupTop) {
+            domainGroupBottom.clearChecked();
+        } else {
+            domainGroupTop.clearChecked();
+        }
+        domainSync = false;
+        if (checkedId == R.id.domainToeic) {
+            domain = Domain.TOEIC;
+        } else if (checkedId == R.id.domainLicense) {
+            domain = Domain.LICENSE;
+        } else if (checkedId == R.id.domainEngineer) {
+            domain = Domain.ENGINEER;
+        } else {
+            domain = Domain.HISTORY;
+        }
+        updateHint();
     }
 
     private void renderTime() {

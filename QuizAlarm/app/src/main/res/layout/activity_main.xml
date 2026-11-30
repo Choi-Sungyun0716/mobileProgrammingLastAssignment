@@ -48,6 +48,19 @@
         app:layout_constraintTop_toBottomOf="@id/subtitleText" />
 
     <TextView
+        android:id="@+id/noteButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="20dp"
+        android:padding="4dp"
+        android:text="@string/wrong_note"
+        android:textColor="@color/blue"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBaseline_toBaselineOf="@id/sectionText"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
         android:id="@+id/emptyText"
         android:layout_width="0dp"
         android:layout_height="wrap_content"

@@ -18,6 +18,10 @@ public class QuizSession {
     public int queueIndex;
     public String status = ONGOING;
     public String phase = PHASE_QUIZ;
+    public long firedAt;
+    public String domain = "";
+    public int hour;
+    public int minute;
 
     public int accuracyPercent() {
         if (originalIds.isEmpty()) {

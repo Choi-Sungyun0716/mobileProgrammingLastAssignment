@@ -6,14 +6,26 @@ import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashSet;
+import java.util.LinkedHashSet;
 import java.util.List;
 
 public class AppDatabase extends SQLiteOpenHelper {
     private static final String DB_NAME = "quiz_alarm.db";
-    private static final int DB_VERSION = 1;
+    private static final int DB_VERSION = 2;
     private static AppDatabase instance;
+    private final Context appContext;
 
     public static synchronized AppDatabase getInstance(Context context) {
         if (instance == null) {
@@ -24,6 +36,7 @@ public class AppDatabase extends SQLiteOpenHelper {
 
     private AppDatabase(Context context) {
         super(context, DB_NAME, null, DB_VERSION);
+        this.appContext = context.getApplicationContext();
     }
 
     @Override
@@ -57,7 +70,11 @@ public class AppDatabase extends SQLiteOpenHelper {
                 + "queue_ids TEXT NOT NULL,"
                 + "queue_index INTEGER NOT NULL,"
                 + "status TEXT NOT NULL,"
-                + "phase TEXT NOT NULL)");
+                + "phase TEXT NOT NULL,"
+                + "fired_at INTEGER NOT NULL,"
+                + "domain TEXT NOT NULL,"
+                + "hour INTEGER NOT NULL,"
+                + "minute INTEGER NOT NULL)");
         db.execSQL("CREATE TABLE attempts ("
                 + "id INTEGER PRIMARY KEY AUTOINCREMENT,"
                 + "session_id INTEGER NOT NULL,"
@@ -70,89 +87,61 @@ public class AppDatabase extends SQLiteOpenHelper {
 
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
-        db.execSQL("DROP TABLE IF EXISTS attempts");
-        db.execSQL("DROP TABLE IF EXISTS sessions");
-        db.execSQL("DROP TABLE IF EXISTS questions");
-        db.execSQL("DROP TABLE IF EXISTS alarms");
-        onCreate(db);
+        if (oldVersion < 2) {
+            ensureColumn(db, "sessions", "fired_at", "INTEGER NOT NULL DEFAULT 0");
+            ensureColumn(db, "sessions", "domain", "TEXT");
+            ensureColumn(db, "sessions", "hour", "INTEGER NOT NULL DEFAULT 0");
+            ensureColumn(db, "sessions", "minute", "INTEGER NOT NULL DEFAULT 0");
+            db.execSQL("UPDATE sessions SET "
+                    + "domain = COALESCE((SELECT alarms.domain FROM alarms WHERE alarms.id = sessions.alarm_id), ''), "
+                    + "hour = COALESCE((SELECT alarms.hour FROM alarms WHERE alarms.id = sessions.alarm_id), hour), "
+                    + "minute = COALESCE((SELECT alarms.minute FROM alarms WHERE alarms.id = sessions.alarm_id), minute) "
+                    + "WHERE domain IS NULL OR domain = ''");
+            db.execSQL("DELETE FROM questions");
+            seedQuestions(db);
+        }
     }
 
     private void seedQuestions(SQLiteDatabase db) {
         // 직접 작성한 연습 문제. 기출 지문을 옮기지 않는다.
-        insertQuestion(db, Domain.HISTORY, "훈민정음이 창제된 해로 옳은 것은?",
-                "1392년", "1443년", "1446년", "1919년", 1);
-        insertQuestion(db, Domain.HISTORY, "훈민정음이 반포된 해로 옳은 것은?",
-                "1443년", "1392년", "1446년", "1592년", 2);
-        insertQuestion(db, Domain.HISTORY, "조선을 건국한 인물은?",
-                "왕건", "이순신", "세종", "이성계", 3);
-        insertQuestion(db, Domain.HISTORY, "조선이 건국된 해는?",
-                "918년", "1392년", "1910년", "1945년", 1);
-        insertQuestion(db, Domain.HISTORY, "3·1 운동이 일어난 해는?",
-                "1910년", "1945년", "1919년", "1894년", 2);
-        insertQuestion(db, Domain.HISTORY, "임진왜란이 시작된 해는?",
-                "1636년", "1392년", "1910년", "1592년", 3);
-        insertQuestion(db, Domain.HISTORY, "고구려를 세운 인물로 알려진 사람은?",
-                "온조", "주몽", "박혁거세", "왕건", 1);
-        insertQuestion(db, Domain.HISTORY, "광복이 이루어진 해는?",
-                "1948년", "1919년", "1945년", "1950년", 2);
-        insertQuestion(db, Domain.HISTORY, "한글을 창제한 임금은?",
-                "태조", "세조", "정조", "세종", 3);
-        insertQuestion(db, Domain.HISTORY, "병자호란이 일어난 해는?",
-                "1592년", "1636년", "1392년", "1910년", 1);
-        insertQuestion(db, Domain.HISTORY, "삼국 통일을 완성한 신라의 왕은?",
-                "무열왕", "문무왕", "진흥왕", "법흥왕", 1);
-        insertQuestion(db, Domain.HISTORY, "대한민국 정부가 수립된 해는?",
-                "1945년", "1948년", "1950년", "1960년", 1);
+        try {
+            JSONArray array = new JSONArray(readAsset("questions.json"));
+            for (int i = 0; i < array.length(); i++) {
+                JSONObject item = array.getJSONObject(i);
+                JSONArray choices = item.getJSONArray("choices");
+                insertQuestion(db, item.getString("domain"), item.getString("prompt"),
+                        choices.getString(0), choices.getString(1),
+                        choices.getString(2), choices.getString(3),
+                        item.getInt("answer"));
+            }
+        } catch (JSONException exception) {
+            throw new IllegalStateException("문제 파일을 해석할 수 없습니다.", exception);
+        }
+    }
 
-        insertQuestion(db, Domain.TOEIC, "The meeting was _____ because the manager was ill.",
-                "invented", "postponed", "borrowed", "melted", 1);
-        insertQuestion(db, Domain.TOEIC, "She has worked here _____ 2020.",
-                "for", "during", "since", "while", 2);
-        insertQuestion(db, Domain.TOEIC, "Could you _____ the window? It is cold.",
-                "closed", "closing", "close", "to close", 2);
-        insertQuestion(db, Domain.TOEIC, "The report must be _____ by Friday.",
-                "submit", "submitting", "submits", "submitted", 3);
-        insertQuestion(db, Domain.TOEIC, "I look forward to _____ you next week.",
-                "see", "saw", "seeing", "seen", 2);
-        insertQuestion(db, Domain.TOEIC, "There is not _____ milk in the fridge.",
-                "many", "few", "any", "a few", 2);
-        insertQuestion(db, Domain.TOEIC, "He speaks English _____ than his brother.",
-                "fluent", "fluently", "more fluently", "most fluent", 2);
-        insertQuestion(db, Domain.TOEIC, "The package _____ yesterday.",
-                "delivers", "was delivered", "is delivering", "deliver", 1);
-        insertQuestion(db, Domain.TOEIC, "If it rains tomorrow, we _____ the picnic.",
-                "cancel", "canceled", "will cancel", "cancelling", 2);
-        insertQuestion(db, Domain.TOEIC, "Please let me _____ if you need help.",
-                "to know", "knowing", "known", "know", 3);
-        insertQuestion(db, Domain.TOEIC, "This laptop is _____ expensive for me to buy.",
-                "too", "enough", "such", "very much", 0);
-        insertQuestion(db, Domain.TOEIC, "The documents _____ on the desk this morning.",
-                "were", "was", "is", "be", 0);
+    private String readAsset(String name) {
+        StringBuilder builder = new StringBuilder();
+        try (InputStream input = appContext.getAssets().open(name);
+             BufferedReader reader = new BufferedReader(new InputStreamReader(input, StandardCharsets.UTF_8))) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                builder.append(line);
+            }
+        } catch (IOException exception) {
+            throw new IllegalStateException("문제 파일을 읽을 수 없습니다.", exception);
+        }
+        return builder.toString();
+    }
 
-        insertQuestion(db, Domain.LICENSE, "어린이 보호구역의 제한속도는?",
-                "시속 30km", "시속 40km", "시속 50km", "시속 60km", 0);
-        insertQuestion(db, Domain.LICENSE, "음주운전 단속 기준이 되는 혈중알코올농도는?",
-                "0.01% 이상", "0.03% 이상", "0.08% 이상", "0.10% 이상", 1);
-        insertQuestion(db, Domain.LICENSE, "안전띠를 매야 하는 좌석은?",
-                "운전석만", "앞좌석만", "모든 좌석", "고속도로에서만", 2);
-        insertQuestion(db, Domain.LICENSE, "보행자가 횡단보도를 건너고 있을 때 운전자는?",
-                "경적을 울리며 통과한다", "일시정지하여 보행자를 보낸다", "속도를 높여 먼저 지나간다", "중앙선 쪽으로 피한다", 1);
-        insertQuestion(db, Domain.LICENSE, "고속도로에서 이륜자동차의 통행은?",
-                "긴급자동차를 제외하고 금지된다", "모든 이륜차가 가능하다", "주간에만 가능하다", "헬멧을 쓰면 가능하다", 0);
-        insertQuestion(db, Domain.LICENSE, "황색 신호에서 정지선 앞에 안전하게 멈출 수 있을 때?",
-                "빠르게 통과한다", "정지선 앞에 정지한다", "경적을 울린다", "유턴한다", 1);
-        insertQuestion(db, Domain.LICENSE, "버스 전용차로가 운영 중일 때 승용차는?",
-                "전용차로로 주행한다", "전용차로 밖의 차로로 주행한다", "갓길로 주행한다", "역주행한다", 1);
-        insertQuestion(db, Domain.LICENSE, "교차로에서 우회전할 때 가장 먼저 확인할 것은?",
-                "뒤차의 경적", "횡단하는 보행자", "연료량", "라디오 음량", 1);
-        insertQuestion(db, Domain.LICENSE, "안개로 앞이 잘 보이지 않을 때 켜는 등은?",
-                "실내등", "안개등", "번호등만", "후진등", 1);
-        insertQuestion(db, Domain.LICENSE, "주정차가 금지되는 곳은?",
-                "횡단보도", "지정된 주차장", "자기 집 차고", "공영주차장", 0);
-        insertQuestion(db, Domain.LICENSE, "긴급자동차가 다가올 때 운전자는?",
-                "속도를 높인다", "오른쪽으로 피하여 진로를 양보한다", "도로 중앙에 급정거한다", "경적으로 응답한다", 1);
-        insertQuestion(db, Domain.LICENSE, "철길 건널목 차단기가 내려오고 있으면?",
-                "속도를 높여 통과한다", "차단기 앞에 정지한다", "경적을 울리며 통과한다", "중앙선으로 피한다", 1);
+    private void ensureColumn(SQLiteDatabase db, String table, String column, String definition) {
+        try (Cursor cursor = db.rawQuery("PRAGMA table_info(" + table + ")", null)) {
+            while (cursor.moveToNext()) {
+                if (column.equalsIgnoreCase(cursor.getString(cursor.getColumnIndexOrThrow("name")))) {
+                    return;
+                }
+            }
+        }
+        db.execSQL("ALTER TABLE " + table + " ADD COLUMN " + column + " " + definition);
     }
 
     private void insertQuestion(SQLiteDatabase db, String domain, String prompt,
@@ -211,9 +200,7 @@ public class AppDatabase extends SQLiteOpenHelper {
     }
 
     public void deleteAlarm(long id) {
-        SQLiteDatabase db = getWritableDatabase();
-        deleteSessionsForAlarm(db, id);
-        db.delete("alarms", "id=?", new String[]{String.valueOf(id)});
+        getWritableDatabase().delete("alarms", "id=?", new String[]{String.valueOf(id)});
     }
 
     public int countQuestions(String domain) {
@@ -263,6 +250,10 @@ public class AppDatabase extends SQLiteOpenHelper {
     }
 
     public QuizSession createSession(Alarm alarm) {
+        QuizSession ongoing = getOngoingSession(alarm.id);
+        if (ongoing != null) {
+            return ongoing;
+        }
         SQLiteDatabase db = getWritableDatabase();
         List<Question> pool = new ArrayList<>();
         try (Cursor cursor = db.query("questions", null, "domain=?", new String[]{alarm.domain}, null, null, null)) {
@@ -274,12 +265,26 @@ public class AppDatabase extends SQLiteOpenHelper {
             return null;
         }
         Collections.shuffle(pool);
-        int count = Math.min(alarm.questionCount, pool.size());
-        List<Long> ids = new ArrayList<>();
-        for (int i = 0; i < count; i++) {
-            ids.add(pool.get(i).id);
+        LinkedHashSet<Long> picked = new LinkedHashSet<>();
+        HashSet<String> prompts = new HashSet<>();
+        for (Question question : pool) {
+            if (question.id <= 0 || question.prompt == null) {
+                continue;
+            }
+            if (!prompts.add(question.prompt.trim())) {
+                continue;
+            }
+            if (!picked.add(question.id)) {
+                continue;
+            }
+            if (picked.size() >= alarm.questionCount) {
+                break;
+            }
         }
-        deleteSessionsForAlarm(db, alarm.id);
+        if (picked.isEmpty()) {
+            return null;
+        }
+        List<Long> ids = new ArrayList<>(picked);
 
         QuizSession session = new QuizSession();
         session.alarmId = alarm.id;
@@ -290,6 +295,10 @@ public class AppDatabase extends SQLiteOpenHelper {
         session.queueIndex = 0;
         session.status = QuizSession.ONGOING;
         session.phase = QuizSession.PHASE_QUIZ;
+        session.firedAt = System.currentTimeMillis();
+        session.domain = alarm.domain == null ? "" : alarm.domain;
+        session.hour = alarm.hour;
+        session.minute = alarm.minute;
         session.id = db.insert("sessions", null, sessionValues(session));
         return session;
     }
@@ -308,14 +317,63 @@ public class AppDatabase extends SQLiteOpenHelper {
         getWritableDatabase().insert("attempts", null, values);
     }
 
-    private void deleteSessionsForAlarm(SQLiteDatabase db, long alarmId) {
-        try (Cursor cursor = db.query("sessions", new String[]{"id"}, "alarm_id=?",
-                new String[]{String.valueOf(alarmId)}, null, null, null)) {
+    public List<NoteRecord> getNoteRecords() {
+        List<QuizSession> sessions = new ArrayList<>();
+        SQLiteDatabase db = getReadableDatabase();
+        try (Cursor cursor = db.query("sessions", null, null, null, null, null, "fired_at DESC, id DESC")) {
             while (cursor.moveToNext()) {
-                db.delete("attempts", "session_id=?", new String[]{String.valueOf(cursor.getLong(0))});
+                sessions.add(readSession(cursor));
             }
         }
-        db.delete("sessions", "alarm_id=?", new String[]{String.valueOf(alarmId)});
+        List<NoteRecord> records = new ArrayList<>();
+        for (QuizSession session : sessions) {
+            NoteRecord record = new NoteRecord();
+            record.sessionId = session.id;
+            record.firedAt = session.firedAt;
+            record.domain = session.domain;
+            record.hour = session.hour;
+            record.minute = session.minute;
+            record.status = session.status;
+            for (Long questionId : session.originalIds) {
+                NoteRecord.NoteItem item = new NoteRecord.NoteItem();
+                Question question = getQuestion(questionId);
+                if (question == null) {
+                    question = new Question();
+                    question.id = questionId;
+                    question.prompt = "";
+                    question.choice1 = "-";
+                    question.choice2 = "-";
+                    question.choice3 = "-";
+                    question.choice4 = "-";
+                    question.answerIndex = 0;
+                }
+                item.question = question;
+                item.answeredCorrectly = session.correctIds.contains(questionId);
+                try (Cursor attempts = db.query(
+                        "attempts",
+                        new String[]{"round", "selected_index", "correct"},
+                        "session_id=? AND question_id=?",
+                        new String[]{String.valueOf(session.id), String.valueOf(questionId)},
+                        null, null, "id ASC")) {
+                    while (attempts.moveToNext()) {
+                        NoteRecord.NoteAttempt attempt = new NoteRecord.NoteAttempt();
+                        attempt.round = attempts.getInt(0);
+                        attempt.selectedIndex = attempts.getInt(1);
+                        attempt.correct = attempts.getInt(2) == 1;
+                        if (!attempt.correct) {
+                            item.wrongCount++;
+                        }
+                        if (attempt.correct) {
+                            item.answeredCorrectly = true;
+                        }
+                        item.attempts.add(attempt);
+                    }
+                }
+                record.items.add(item);
+            }
+            records.add(record);
+        }
+        return records;
     }
 
     private ContentValues alarmValues(Alarm alarm) {
@@ -342,6 +400,10 @@ public class AppDatabase extends SQLiteOpenHelper {
         values.put("queue_index", session.queueIndex);
         values.put("status", session.status);
         values.put("phase", session.phase);
+        values.put("fired_at", session.firedAt);
+        values.put("domain", session.domain == null ? "" : session.domain);
+        values.put("hour", session.hour);
+        values.put("minute", session.minute);
         return values;
     }
 
@@ -390,6 +452,13 @@ public class AppDatabase extends SQLiteOpenHelper {
         session.queueIndex = cursor.getInt(cursor.getColumnIndexOrThrow("queue_index"));
         session.status = cursor.getString(cursor.getColumnIndexOrThrow("status"));
         session.phase = cursor.getString(cursor.getColumnIndexOrThrow("phase"));
+        session.firedAt = cursor.getLong(cursor.getColumnIndexOrThrow("fired_at"));
+        session.domain = cursor.getString(cursor.getColumnIndexOrThrow("domain"));
+        session.hour = cursor.getInt(cursor.getColumnIndexOrThrow("hour"));
+        session.minute = cursor.getInt(cursor.getColumnIndexOrThrow("minute"));
+        if (session.domain == null) {
+            session.domain = "";
+        }
         return session;
     }
 }

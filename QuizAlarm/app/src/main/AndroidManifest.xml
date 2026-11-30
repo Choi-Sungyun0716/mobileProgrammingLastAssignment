@@ -33,6 +33,10 @@
             android:exported="false" />
 
         <activity
+            android:name=".WrongNoteActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".QuizActivity"
             android:exported="false"
             android:launchMode="singleTop"

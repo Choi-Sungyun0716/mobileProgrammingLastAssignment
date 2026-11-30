@@ -14,8 +14,15 @@
     <string name="sound">알람음</string>
     <string name="domain">도메인</string>
     <string name="history">한국사</string>
-    <string name="toeic">TOEIC</string>
+    <string name="toeic">토익</string>
     <string name="license">운전면허</string>
+    <string name="engineer">정보처리기사</string>
+    <string name="wrong_note">오답노트</string>
+    <string name="empty_notes">아직 울린 알람의 풀이 기록이 없습니다.</string>
+    <string name="note_missing">문제를 찾을 수 없습니다.</string>
+    <string name="show_questions">문제 보기</string>
+    <string name="hide_questions">접기</string>
+    <string name="note_detail">문제 기록</string>
     <string name="question_count">문제 수</string>
     <string name="target_accuracy">목표 정답률</string>
     <string name="repeat">반복</string>

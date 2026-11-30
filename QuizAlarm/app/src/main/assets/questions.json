@@ -1,0 +1,4402 @@
+[
+  {
+    "domain": "history",
+    "prompt": "고조선을 세운 인물로 전해지는 사람은?",
+    "choices": [
+      "단군왕검",
+      "주몽",
+      "온조",
+      "박혁거세"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "고조선의 사회 규범으로 전해지는 법은?",
+    "choices": [
+      "경국대전",
+      "8조법",
+      "대명률",
+      "화백"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "위만조선을 멸망시킨 세력은?",
+    "choices": [
+      "당",
+      "일본",
+      "한",
+      "거란"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "고구려를 세운 사람은?",
+    "choices": [
+      "온조",
+      "박혁거세",
+      "김수로",
+      "주몽"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "백제를 세운 사람으로 알려진 인물은?",
+    "choices": [
+      "온조",
+      "주몽",
+      "견훤",
+      "왕건"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "신라를 세운 사람으로 알려진 인물은?",
+    "choices": [
+      "김수로",
+      "박혁거세",
+      "주몽",
+      "온조"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "금관가야를 세운 인물로 전해지는 사람은?",
+    "choices": [
+      "김유신",
+      "김춘추",
+      "김수로",
+      "김부식"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "고구려의 영토를 크게 넓힌 왕은?",
+    "choices": [
+      "무열왕",
+      "성왕",
+      "문무왕",
+      "광개토대왕"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "살수대첩을 지휘한 고구려 장수는?",
+    "choices": [
+      "을지문덕",
+      "양만춘",
+      "연개소문",
+      "김유신"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "안시성에서 당의 공격을 막아 낸 인물은?",
+    "choices": [
+      "을지문덕",
+      "양만춘",
+      "계백",
+      "김춘추"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "백제의 성왕이 옮긴 새 수도는?",
+    "choices": [
+      "웅진",
+      "한성",
+      "사비",
+      "금성"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "475년 백제의 한성을 함락한 나라는?",
+    "choices": [
+      "신라",
+      "당",
+      "왜",
+      "고구려"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "화랑도를 국가 조직으로 정비한 신라 왕은?",
+    "choices": [
+      "진흥왕",
+      "법흥왕",
+      "선덕여왕",
+      "문무왕"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "신라에서 불교를 공인한 왕은?",
+    "choices": [
+      "진흥왕",
+      "법흥왕",
+      "무열왕",
+      "신문왕"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "황룡사 9층 목탑 건립을 건의한 승려는?",
+    "choices": [
+      "원효",
+      "의상",
+      "자장",
+      "혜초"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "화엄 사상을 펼친 신라 승려는?",
+    "choices": [
+      "원효",
+      "자장",
+      "일연",
+      "의상"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "해골에 담긴 물을 마시고 깨달음을 얻었다는 일화의 승려는?",
+    "choices": [
+      "원효",
+      "의상",
+      "도선",
+      "지눌"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "신라 무열왕의 즉위 전 이름은?",
+    "choices": [
+      "김유신",
+      "김춘추",
+      "김서현",
+      "김부식"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "삼국 통일을 완성한 신라 왕은?",
+    "choices": [
+      "무열왕",
+      "신문왕",
+      "문무왕",
+      "성덕왕"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "황산벌에서 신라군과 싸우다 전사한 백제 장수는?",
+    "choices": [
+      "흑치상지",
+      "복신",
+      "검모잠",
+      "계백"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "삼국 통일 전쟁 때 신라군을 이끈 장군은?",
+    "choices": [
+      "김유신",
+      "을지문덕",
+      "강감찬",
+      "최영"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "발해를 건국한 사람은?",
+    "choices": [
+      "궁예",
+      "대조영",
+      "견훤",
+      "왕건"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "발해가 해동성국으로 불린 시기의 왕은?",
+    "choices": [
+      "고왕",
+      "무왕",
+      "선왕",
+      "문왕"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "발해를 멸망시킨 나라는?",
+    "choices": [
+      "당",
+      "신라",
+      "일본",
+      "거란"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "후고구려를 세운 사람은?",
+    "choices": [
+      "궁예",
+      "견훤",
+      "왕건",
+      "김헌창"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "후백제를 세운 사람은?",
+    "choices": [
+      "궁예",
+      "견훤",
+      "왕건",
+      "능창"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "고려를 건국한 사람은?",
+    "choices": [
+      "궁예",
+      "견훤",
+      "왕건",
+      "이성계"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "고려가 건국된 해는?",
+    "choices": [
+      "936년",
+      "1392년",
+      "668년",
+      "918년"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "후삼국을 다시 통일한 고려 왕은?",
+    "choices": [
+      "태조",
+      "광종",
+      "성종",
+      "공민왕"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "노비안검법을 실시한 고려 왕은?",
+    "choices": [
+      "태조",
+      "광종",
+      "성종",
+      "현종"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "과거제를 도입한 고려 왕은?",
+    "choices": [
+      "태조",
+      "공민왕",
+      "광종",
+      "우왕"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "최승로의 시무 28조를 받아들인 고려 왕은?",
+    "choices": [
+      "광종",
+      "현종",
+      "문종",
+      "성종"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "고려 무신정변은 몇 년에 일어났나?",
+    "choices": [
+      "1170년",
+      "1126년",
+      "1231년",
+      "1270년"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "고려 무신정권의 최고 권력 기구는?",
+    "choices": [
+      "도병마사",
+      "교정도감",
+      "식목도감",
+      "중추원"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "몽골 침입 때 강화도로 도읍을 옮긴 시기의 집권 세력은?",
+    "choices": [
+      "공민왕",
+      "광종",
+      "최씨 무신정권",
+      "성종"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "삼별초를 이끌고 진도에서 대몽 항쟁을 벌인 인물은?",
+    "choices": [
+      "김윤후",
+      "박서",
+      "김통정",
+      "배중손"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "처인성에서 몽골 장수 살리타를 물리친 승려는?",
+    "choices": [
+      "김윤후",
+      "일연",
+      "지눌",
+      "보조국사"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "쌍성총관부를 수복한 고려 왕은?",
+    "choices": [
+      "충렬왕",
+      "공민왕",
+      "원종",
+      "우왕"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "직지심체요절을 금속활자로 찍은 절은?",
+    "choices": [
+      "해인사",
+      "불국사",
+      "흥덕사",
+      "송광사"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "팔만대장경 판목을 보관한 절은?",
+    "choices": [
+      "불국사",
+      "석굴암",
+      "황룡사",
+      "해인사"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "삼국유사를 편찬한 승려는?",
+    "choices": [
+      "일연",
+      "김부식",
+      "이제현",
+      "이규보"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "삼국사기를 편찬한 사람은?",
+    "choices": [
+      "일연",
+      "김부식",
+      "이색",
+      "정몽주"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "조선을 건국한 인물은?",
+    "choices": [
+      "왕건",
+      "정도전",
+      "이성계",
+      "이방원"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "조선이 건국된 해는?",
+    "choices": [
+      "918년",
+      "1443년",
+      "1592년",
+      "1392년"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "한양 천도를 적극 추진한 조선 개국 공신은?",
+    "choices": [
+      "정도전",
+      "정몽주",
+      "최영",
+      "이순신"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "조선 건국에 반대하다 선죽교에서 죽은 인물은?",
+    "choices": [
+      "정도전",
+      "정몽주",
+      "남은",
+      "조준"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "훈민정음을 창제한 임금은?",
+    "choices": [
+      "세조",
+      "태종",
+      "세종",
+      "정조"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "훈민정음이 창제된 해로 알려진 것은?",
+    "choices": [
+      "1392년",
+      "1446년",
+      "1592년",
+      "1443년"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "훈민정음이 반포된 해는?",
+    "choices": [
+      "1446년",
+      "1443년",
+      "1453년",
+      "1392년"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "집현전을 두어 학문을 장려한 조선 왕은?",
+    "choices": [
+      "연산군",
+      "세종",
+      "광해군",
+      "세조"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "측우기 제작이 이루어진 시기의 왕은?",
+    "choices": [
+      "영조",
+      "정조",
+      "세종",
+      "고종"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "계유정난을 일으켜 권력을 잡은 인물은?",
+    "choices": [
+      "안평대군",
+      "단종",
+      "김종서",
+      "수양대군"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "경국대전을 완성해 반포한 왕은?",
+    "choices": [
+      "성종",
+      "세종",
+      "세조",
+      "중종"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "무오사화의 빌미가 된 글은?",
+    "choices": [
+      "직지심체요절",
+      "조의제문",
+      "목민심서",
+      "열하일기"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "주세붕이 백운동에 처음 세운 교육 기관은?",
+    "choices": [
+      "향교",
+      "성균관",
+      "서원",
+      "집현전"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "임진왜란에 대비해 십만 양병을 주장한 인물은?",
+    "choices": [
+      "이황",
+      "조식",
+      "정철",
+      "이이"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "임진왜란이 시작된 해는?",
+    "choices": [
+      "1592년",
+      "1636년",
+      "1392년",
+      "1876년"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "한산도 대첩을 이끈 장수는?",
+    "choices": [
+      "권율",
+      "이순신",
+      "김시민",
+      "곽재우"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "행주대첩을 지휘한 장수는?",
+    "choices": [
+      "이순신",
+      "김시민",
+      "권율",
+      "유성룡"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "제1차 진주성 전투를 이끈 목사는?",
+    "choices": [
+      "곽재우",
+      "고경명",
+      "조헌",
+      "김시민"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "임진왜란의 교훈을 담은 징비록의 저자는?",
+    "choices": [
+      "유성룡",
+      "이순신",
+      "이항복",
+      "이이"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "병자호란이 일어난 해는?",
+    "choices": [
+      "1592년",
+      "1636년",
+      "1627년",
+      "1623년"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "삼전도에서 청에 항복한 조선 왕은?",
+    "choices": [
+      "선조",
+      "광해군",
+      "인조",
+      "효종"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "청을 정벌하자는 북벌론을 편 왕은?",
+    "choices": [
+      "현종",
+      "숙종",
+      "경종",
+      "효종"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "상평통보가 널리 유통되기 시작한 시기에 가까운 왕은?",
+    "choices": [
+      "숙종",
+      "세종",
+      "태조",
+      "연산군"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "대동법을 경기도에 처음 시행한 시기의 왕은?",
+    "choices": [
+      "선조",
+      "광해군",
+      "인조",
+      "영조"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "붕당의 폐해를 줄이려 탕평을 추진한 왕은?",
+    "choices": [
+      "선조",
+      "광해군",
+      "영조",
+      "고종"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "군역의 부담을 고르게 하려 균역법을 시행한 왕은?",
+    "choices": [
+      "정조",
+      "순조",
+      "철종",
+      "영조"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "규장각을 정책 자문 기구로 키운 왕은?",
+    "choices": [
+      "정조",
+      "영조",
+      "순조",
+      "헌종"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "지방 수령의 자세를 다룬 목민심서의 저자는?",
+    "choices": [
+      "박지원",
+      "정약용",
+      "박제가",
+      "유형원"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "청 여행 견문을 담은 열하일기의 저자는?",
+    "choices": [
+      "박제가",
+      "정약용",
+      "박지원",
+      "홍대용"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "청의 문물을 배우자는 북학의를 쓴 실학자는?",
+    "choices": [
+      "박지원",
+      "정약용",
+      "안정복",
+      "박제가"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "홍경래의 난이 일어난 지역은?",
+    "choices": [
+      "평안도",
+      "전라도",
+      "경상도",
+      "제주"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "1860년 동학을 창시한 사람은?",
+    "choices": [
+      "최시형",
+      "최제우",
+      "전봉준",
+      "손병희"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "1866년 병인양요를 일으킨 나라는?",
+    "choices": [
+      "미국",
+      "영국",
+      "프랑스",
+      "일본"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "1871년 신미양요를 일으킨 나라는?",
+    "choices": [
+      "프랑스",
+      "청",
+      "러시아",
+      "미국"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "운요호 사건을 일으킨 나라는?",
+    "choices": [
+      "일본",
+      "미국",
+      "영국",
+      "청"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "강화도 조약이 체결된 해는?",
+    "choices": [
+      "1882년",
+      "1876년",
+      "1884년",
+      "1894년"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "임오군란이 일어난 해는?",
+    "choices": [
+      "1884년",
+      "1894년",
+      "1882년",
+      "1876년"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "갑신정변을 주도한 인물은?",
+    "choices": [
+      "전봉준",
+      "홍영식",
+      "서재필",
+      "김옥균"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "갑오개혁이 추진된 해는?",
+    "choices": [
+      "1894년",
+      "1884년",
+      "1895년",
+      "1905년"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "을미사변 때 시해된 인물은?",
+    "choices": [
+      "흥선대원군",
+      "명성황후",
+      "고종",
+      "민영익"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "독립협회를 이끈 대표 인물은?",
+    "choices": [
+      "이완용",
+      "송병준",
+      "서재필",
+      "이용구"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "독립문 건립을 추진한 단체는?",
+    "choices": [
+      "신민회",
+      "보안회",
+      "헌정연구회",
+      "독립협회"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "대한제국이 선포된 해는?",
+    "choices": [
+      "1897년",
+      "1894년",
+      "1905년",
+      "1910년"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "을사늑약이 체결된 해는?",
+    "choices": [
+      "1904년",
+      "1905년",
+      "1907년",
+      "1910년"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "대한제국의 국권이 피탈된 해는?",
+    "choices": [
+      "1905년",
+      "1919년",
+      "1910년",
+      "1945년"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "3·1 운동이 일어난 해는?",
+    "choices": [
+      "1910년",
+      "1926년",
+      "1945년",
+      "1919년"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "대한민국 임시정부가 처음 세워진 도시는?",
+    "choices": [
+      "상하이",
+      "충칭",
+      "서울",
+      "블라디보스토크"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "1909년 하얼빈에서 이토 히로부미를 저격한 사람은?",
+    "choices": [
+      "윤봉길",
+      "안중근",
+      "이봉창",
+      "김구"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "상하이 훙커우 공원에서 도시락 폭탄 의거를 한 사람은?",
+    "choices": [
+      "이봉창",
+      "안중근",
+      "윤봉길",
+      "김상옥"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "도쿄에서 일왕에게 폭탄을 던진 사람은?",
+    "choices": [
+      "윤봉길",
+      "안중근",
+      "강우규",
+      "이봉창"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "일제로부터 광복한 해는?",
+    "choices": [
+      "1945년",
+      "1948년",
+      "1950년",
+      "1919년"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "제헌 국회의원 선거가 실시된 해는?",
+    "choices": [
+      "1945년",
+      "1948년",
+      "1950년",
+      "1960년"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "대한민국 정부가 수립된 해는?",
+    "choices": [
+      "1945년",
+      "1953년",
+      "1948년",
+      "1961년"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "6·25 전쟁이 시작된 해는?",
+    "choices": [
+      "1948년",
+      "1953년",
+      "1960년",
+      "1950년"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "history",
+    "prompt": "4·19 혁명이 일어난 해는?",
+    "choices": [
+      "1960년",
+      "1950년",
+      "1961년",
+      "1972년"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "history",
+    "prompt": "5·18 민주화운동의 중심 도시는?",
+    "choices": [
+      "부산",
+      "광주",
+      "서울",
+      "대구"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "history",
+    "prompt": "6월 민주 항쟁이 일어난 해는?",
+    "choices": [
+      "1980년",
+      "1979년",
+      "1987년",
+      "1991년"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "history",
+    "prompt": "평양 천도 이후 남진 정책을 편 고구려 왕은?",
+    "choices": [
+      "광개토대왕",
+      "소수림왕",
+      "미천왕",
+      "장수왕"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The meeting was _____ until Monday because the manager was away.",
+    "choices": [
+      "postponed",
+      "invented",
+      "melted",
+      "borrowed"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "She has worked in this office _____ 2019.",
+    "choices": [
+      "for",
+      "since",
+      "during",
+      "while"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Please _____ the window. The room is cold.",
+    "choices": [
+      "closed",
+      "closing",
+      "close",
+      "to closing"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The final report must be _____ before noon.",
+    "choices": [
+      "submit",
+      "submitting",
+      "submits",
+      "submitted"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "I look forward to _____ you at the seminar.",
+    "choices": [
+      "seeing",
+      "see",
+      "saw",
+      "seen"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "There is not _____ paper left in the printer.",
+    "choices": [
+      "many",
+      "any",
+      "few",
+      "a few"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Mina speaks English _____ than her coworker.",
+    "choices": [
+      "fluent",
+      "fluently",
+      "more fluently",
+      "most fluent"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The package _____ to the client yesterday.",
+    "choices": [
+      "delivers",
+      "is delivering",
+      "deliver",
+      "was delivered"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "If it rains tomorrow, the outdoor event _____ indoors.",
+    "choices": [
+      "will move",
+      "moved",
+      "moving",
+      "moves yesterday"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Please let me _____ when the guest arrives.",
+    "choices": [
+      "to know",
+      "know",
+      "knowing",
+      "known"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "This model is _____ expensive for our small team.",
+    "choices": [
+      "enough",
+      "such",
+      "too",
+      "very much"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The files _____ on my desk this morning.",
+    "choices": [
+      "was",
+      "is",
+      "be",
+      "were"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Mr. Park is responsible _____ training new staff.",
+    "choices": [
+      "for",
+      "to",
+      "at",
+      "by"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "We need to finish the draft _____ Friday.",
+    "choices": [
+      "until",
+      "by",
+      "since",
+      "during"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The new software is easy _____.",
+    "choices": [
+      "using",
+      "use",
+      "to use",
+      "used"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "She suggested _____ the meeting earlier.",
+    "choices": [
+      "to starting",
+      "start",
+      "started",
+      "starting"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Neither the manager nor the interns _____ the password.",
+    "choices": [
+      "know",
+      "knows",
+      "knowing",
+      "known"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The workshop, _____ starts at nine, is free.",
+    "choices": [
+      "who",
+      "which",
+      "what",
+      "where"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The person _____ called you is from accounting.",
+    "choices": [
+      "which",
+      "whose",
+      "who",
+      "whom is"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "This is the office _____ we keep the samples.",
+    "choices": [
+      "which",
+      "who",
+      "when",
+      "where"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "I have not seen that client _____ last March.",
+    "choices": [
+      "since",
+      "for",
+      "ago",
+      "during"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "They have lived in Busan _____ five years.",
+    "choices": [
+      "since",
+      "for",
+      "ago",
+      "by"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Would you mind _____ the door?",
+    "choices": [
+      "to close",
+      "close",
+      "closing",
+      "closed"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "He avoided _____ the mistake again.",
+    "choices": [
+      "to make",
+      "make",
+      "made",
+      "making"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The contract was signed _____ both companies.",
+    "choices": [
+      "by",
+      "with",
+      "for",
+      "to"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Sales increased _____ 20 percent last quarter.",
+    "choices": [
+      "to",
+      "by",
+      "at",
+      "on"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Please put the receipt _____ the folder.",
+    "choices": [
+      "at",
+      "on top",
+      "in",
+      "between of"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "We arrived _____ the airport an hour early.",
+    "choices": [
+      "in",
+      "to",
+      "on",
+      "at"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The train leaves _____ 7:40.",
+    "choices": [
+      "at",
+      "in",
+      "on",
+      "by the"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The conference is _____ June 3.",
+    "choices": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Our team will travel to Osaka _____ May.",
+    "choices": [
+      "on",
+      "at",
+      "in",
+      "the"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "She is interested _____ graphic design.",
+    "choices": [
+      "on",
+      "at",
+      "for",
+      "in"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "He apologized _____ being late.",
+    "choices": [
+      "for",
+      "of",
+      "to",
+      "about to"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "This printer is different _____ the old one.",
+    "choices": [
+      "than",
+      "from",
+      "of",
+      "with"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The results depend _____ the survey answers.",
+    "choices": [
+      "of",
+      "to",
+      "on",
+      "at"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Please turn _____ the projector when the talk ends.",
+    "choices": [
+      "under",
+      "across",
+      "against",
+      "off"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Could you fill _____ this form?",
+    "choices": [
+      "out",
+      "on",
+      "at",
+      "over to"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "We ran _____ of toner during the print job.",
+    "choices": [
+      "off",
+      "out",
+      "away",
+      "over from"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The manager called _____ the meeting.",
+    "choices": [
+      "out",
+      "down to",
+      "off",
+      "away from"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Please look _____ the figures before the call.",
+    "choices": [
+      "out of",
+      "away",
+      "on to",
+      "over"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Employees must wear badges _____ they are in the building.",
+    "choices": [
+      "while",
+      "during",
+      "for",
+      "since of"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "_____ the delay, the shipment arrived on time.",
+    "choices": [
+      "Although",
+      "Despite",
+      "Because",
+      "Even"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "_____ it was late, they finished the proposal.",
+    "choices": [
+      "Despite",
+      "Because of",
+      "Although",
+      "During"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "We canceled the picnic _____ the storm.",
+    "choices": [
+      "because",
+      "although",
+      "so",
+      "because of"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "She left early _____ she could catch the train.",
+    "choices": [
+      "so that",
+      "because of",
+      "despite",
+      "although"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Bring a notebook _____ you need to take notes.",
+    "choices": [
+      "so that of",
+      "in case",
+      "despite",
+      "unless of"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "You cannot enter the lab _____ you wear gloves.",
+    "choices": [
+      "if",
+      "although",
+      "unless",
+      "despite"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "If I _____ the schedule, I would tell you.",
+    "choices": [
+      "know",
+      "will know",
+      "knowing",
+      "knew"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "If they had checked the address, the parcel _____ on time.",
+    "choices": [
+      "would have arrived",
+      "arrived",
+      "will arrive",
+      "arrives"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "By the time you arrive, we _____ the briefing.",
+    "choices": [
+      "finish",
+      "will have finished",
+      "finished yesterday",
+      "are finish"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The technician _____ the server when the power failed.",
+    "choices": [
+      "repairs",
+      "has repair",
+      "was repairing",
+      "repair"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "I _____ the email yet.",
+    "choices": [
+      "did not sent",
+      "have not send",
+      "not sent",
+      "have not sent"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "She _____ to the branch office every Monday.",
+    "choices": [
+      "goes",
+      "go",
+      "going",
+      "is go"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The number of complaints _____ decreased.",
+    "choices": [
+      "have",
+      "has",
+      "are",
+      "were been"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Each of the applicants _____ a portfolio.",
+    "choices": [
+      "have",
+      "are having",
+      "has",
+      "were"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "There _____ several errors in the chart.",
+    "choices": [
+      "is",
+      "has",
+      "be",
+      "are"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "There _____ a message for you on the desk.",
+    "choices": [
+      "is",
+      "are",
+      "be",
+      "were being"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The news _____ surprising to the staff.",
+    "choices": [
+      "were",
+      "was",
+      "are",
+      "have"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Mathematics _____ required for this position.",
+    "choices": [
+      "are",
+      "were",
+      "is",
+      "have"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "One of the printers _____ not working.",
+    "choices": [
+      "are",
+      "were",
+      "have",
+      "is"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The committee _____ its decision yesterday.",
+    "choices": [
+      "announced",
+      "announce",
+      "announcing",
+      "are announce"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Please speak more _____. The line is noisy.",
+    "choices": [
+      "clear",
+      "clearly",
+      "clearness",
+      "clearest"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Her explanation was _____ enough for everyone.",
+    "choices": [
+      "clearly",
+      "clarity",
+      "clear",
+      "clearest than"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "We need a _____ reply.",
+    "choices": [
+      "quickly",
+      "quickness",
+      "quickest than",
+      "quick"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "He answered the question _____.",
+    "choices": [
+      "quickly",
+      "quick",
+      "quickness",
+      "more quick"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "This is the _____ office in the company.",
+    "choices": [
+      "busier",
+      "busiest",
+      "busy",
+      "most busyest"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Today is _____ than yesterday.",
+    "choices": [
+      "busiest",
+      "busy",
+      "busier",
+      "more busiest"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Of the three plans, this one is the _____.",
+    "choices": [
+      "better",
+      "good",
+      "more good",
+      "best"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Plan A is _____ than plan B.",
+    "choices": [
+      "better",
+      "best",
+      "good",
+      "more better"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "She is as _____ as the senior designer.",
+    "choices": [
+      "creatively",
+      "creative",
+      "more creative",
+      "creativeness"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The sample is not _____ large as we hoped.",
+    "choices": [
+      "so much",
+      "too",
+      "as",
+      "enough"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The room is spacious enough _____ forty people.",
+    "choices": [
+      "to",
+      "of",
+      "at",
+      "for"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "He is tall enough _____ the top shelf.",
+    "choices": [
+      "to reach",
+      "reaching",
+      "reach",
+      "for reach"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "_____ employees must complete the safety course.",
+    "choices": [
+      "Every",
+      "All",
+      "Each of",
+      "Much"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "_____ employee receives an access card.",
+    "choices": [
+      "All",
+      "Many",
+      "Each",
+      "Several of"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "I have _____ experience in customer service.",
+    "choices": [
+      "few",
+      "many",
+      "a few of",
+      "little"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "We received _____ applications this week.",
+    "choices": [
+      "few",
+      "little",
+      "much",
+      "less of"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "How _____ copies do you need?",
+    "choices": [
+      "much",
+      "many",
+      "little",
+      "less"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "How _____ time do we have before the call?",
+    "choices": [
+      "many",
+      "few",
+      "much",
+      "a few"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The client asked us not _____ the draft.",
+    "choices": [
+      "changing",
+      "change",
+      "changed",
+      "to change"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "It is important _____ the deadline.",
+    "choices": [
+      "to meet",
+      "meeting",
+      "meet",
+      "met"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "_____ late is not acceptable for this shift.",
+    "choices": [
+      "Be",
+      "Being",
+      "Been",
+      "To being"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The staff enjoyed _____ the product fair.",
+    "choices": [
+      "to visit",
+      "visit",
+      "visiting",
+      "visited"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Remember _____ the alarm before you leave.",
+    "choices": [
+      "setting off",
+      "set",
+      "sets",
+      "to set"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "I remember _____ the contract last year.",
+    "choices": [
+      "signing",
+      "to signing",
+      "sign",
+      "signed to"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The brochure _____ next week.",
+    "choices": [
+      "will print by",
+      "will be printed",
+      "is print",
+      "prints by us yesterday"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Customers are _____ to keep their receipts.",
+    "choices": [
+      "advise",
+      "advising",
+      "advised",
+      "advises"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The seats _____ when I called.",
+    "choices": [
+      "have reserve",
+      "are reserve yesterday",
+      "reserving",
+      "had been reserved"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "A new cafe _____ near the station last month.",
+    "choices": [
+      "opened",
+      "is open",
+      "opens",
+      "was open by"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The CEO _____ a short speech at nine tomorrow.",
+    "choices": [
+      "gave yesterday",
+      "will give",
+      "is give",
+      "has gave"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "While I _____ the report, my phone rang.",
+    "choices": [
+      "wrote yet",
+      "write",
+      "was writing",
+      "am written"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "They _____ the budget before the audit started.",
+    "choices": [
+      "review",
+      "are review",
+      "have review yesterday",
+      "had reviewed"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Please confirm _____ the invoice number is correct.",
+    "choices": [
+      "that",
+      "what",
+      "which",
+      "whose"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Do you know _____ the visitor is waiting?",
+    "choices": [
+      "which",
+      "where",
+      "whose",
+      "what place"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Tell me _____ you chose this vendor.",
+    "choices": [
+      "which",
+      "whose",
+      "why",
+      "what reason"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The intern _____ laptop was missing reported it.",
+    "choices": [
+      "who",
+      "which",
+      "whom",
+      "whose"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Not only the price _____ the quality improved.",
+    "choices": [
+      "but also",
+      "and also",
+      "but too",
+      "or also"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "toeic",
+    "prompt": "Both the designer _____ the editor joined the call.",
+    "choices": [
+      "or",
+      "and",
+      "but",
+      "nor"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "toeic",
+    "prompt": "We will start _____ everyone is seated.",
+    "choices": [
+      "unless of",
+      "despite",
+      "once",
+      "during"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "toeic",
+    "prompt": "The office remains closed _____ further notice.",
+    "choices": [
+      "by the time of",
+      "since of",
+      "during of",
+      "until"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "어린이 보호구역의 제한속도는?",
+    "choices": [
+      "시속 30km",
+      "시속 40km",
+      "시속 50km",
+      "시속 60km"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "음주운전으로 단속되는 혈중알코올농도의 시작 기준은?",
+    "choices": [
+      "0.01% 이상",
+      "0.03% 이상",
+      "0.08% 이상",
+      "0.10% 이상"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "안전띠를 매야 하는 좌석은?",
+    "choices": [
+      "운전석만",
+      "앞좌석만",
+      "모든 좌석",
+      "고속도로에서만"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "보행자가 횡단보도를 건너는 중일 때 운전자는?",
+    "choices": [
+      "경적을 울리며 통과한다",
+      "속도를 높여 먼저 지나간다",
+      "중앙선 쪽으로 피한다",
+      "일시정지하여 보낸다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "고속도로에서 이륜자동차의 통행은?",
+    "choices": [
+      "긴급자동차만 가능하다",
+      "모든 이륜차가 가능하다",
+      "주간에만 가능하다",
+      "헬멧을 쓰면 가능하다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "황색 신호에서 정지선 앞에 안전하게 멈출 수 있으면?",
+    "choices": [
+      "빠르게 통과한다",
+      "정지선 앞에 정지한다",
+      "경적을 울린다",
+      "유턴한다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "버스 전용차로가 운영 중일 때 승용차는?",
+    "choices": [
+      "전용차로로 주행한다",
+      "갓길로 주행한다",
+      "전용차로 밖으로 주행한다",
+      "역주행한다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "교차로에서 우회전할 때 가장 먼저 확인할 대상은?",
+    "choices": [
+      "뒤차의 경적",
+      "연료량",
+      "라디오 음량",
+      "횡단하는 보행자"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "안개가 짙어 앞이 잘 보이지 않을 때 우선할 조치는?",
+    "choices": [
+      "속도를 낮추고 안개등과 전조등을 켠다",
+      "상향등만 켜고 가속한다",
+      "실내등만 켠다",
+      "경적을 계속 울린다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "주정차가 금지되는 장소는?",
+    "choices": [
+      "지정된 주차장",
+      "횡단보도",
+      "자기 집 차고",
+      "공영주차장"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "긴급자동차가 다가올 때 일반 운전자는?",
+    "choices": [
+      "속도를 높여 앞선다",
+      "도로 한가운데 급정거한다",
+      "도로 가장자리로 피하여 진로를 양보한다",
+      "경적으로 응답한다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "철길 건널목 차단기가 내려오고 있으면?",
+    "choices": [
+      "속도를 높여 통과한다",
+      "경적을 울리며 통과한다",
+      "중앙선으로 피한다",
+      "차단기 앞에 정지한다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "주차와 달리 정차에 가까운 설명은?",
+    "choices": [
+      "5분을 넘기지 않고 사람이 바로 운전할 수 있는 정지",
+      "차를 두고 자리를 비우는 것",
+      "하루 이상 세워 두는 것",
+      "시동을 끄고 문을 잠그는 것"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "교차로의 가장자리나 도로 모퉁이에서 주정차가 금지되는 거리는?",
+    "choices": [
+      "1미터 이내",
+      "5미터 이내",
+      "30미터 이내",
+      "100미터 이내"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "버스정류장 표지에서 주정차가 금지되는 거리는?",
+    "choices": [
+      "2미터 이내",
+      "50미터 이내",
+      "10미터 이내",
+      "제한 없음"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "소화전 등 소방용수시설 주변에서 주정차가 금지되는 거리는?",
+    "choices": [
+      "1미터 이내",
+      "20미터 이내",
+      "제한 없음",
+      "5미터 이내"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "다리 위에서의 주정차는?",
+    "choices": [
+      "금지된다",
+      "짧게는 허용된다",
+      "주간에만 허용된다",
+      "비상등만 켜면 허용된다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "터널 안에서의 주정차는?",
+    "choices": [
+      "고장만 아니면 허용된다",
+      "금지된다",
+      "야간에만 금지된다",
+      "서행하면 허용된다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "진로를 바꿀 때 방향지시등은 일반도로에서 얼마나 앞에서 켜야 하나?",
+    "choices": [
+      "그 지점 5미터 전",
+      "바꾼 뒤에 켠다",
+      "그 지점 30미터 전",
+      "경적으로 대신한다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "고속도로에서 진로를 바꿀 때 방향지시등을 켜는 시점은?",
+    "choices": [
+      "그 지점 10미터 전",
+      "바꾼 직후",
+      "실선 구간에서만",
+      "그 지점 100미터 전"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "앞지르기가 금지되는 장소는?",
+    "choices": [
+      "터널 안",
+      "편도 3차로의 점선 구간",
+      "넓은 직선 도로",
+      "가속차로"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "앞지르기는 원칙적으로 어느 쪽으로 하나?",
+    "choices": [
+      "오른쪽",
+      "왼쪽",
+      "갓길",
+      "보도"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "앞차가 이미 다른 차를 앞지르는 중이면?",
+    "choices": [
+      "오른쪽으로 따라 앞지른다",
+      "경적을 울려 재촉한다",
+      "그 차를 다시 앞지르면 안 된다",
+      "갓길로 추월한다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "도로의 구부러진 곳이나 고개 마루 부근에서 앞지르기는?",
+    "choices": [
+      "서행하면 가능하다",
+      "주간에만 가능하다",
+      "비상등을 켜면 가능하다",
+      "금지된다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "신호등이 없을 때 폭이 같은 도로로 차가 동시에 들어오면?",
+    "choices": [
+      "오른쪽에서 오는 차에 진로를 양보한다",
+      "왼쪽 차가 항상 우선한다",
+      "큰 차가 항상 우선한다",
+      "경적을 먼저 울린 차가 우선한다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "교통정리가 없는 교차로에는 이미 들어가 있는 차가 있을 때?",
+    "choices": [
+      "나중에 온 차가 우선한다",
+      "그 차가 먼저 통과하게 한다",
+      "좌회전 차가 항상 우선한다",
+      "경적 순서로 진행한다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "회전교차로에 들어가기 전에는?",
+    "choices": [
+      "속도를 높여 먼저 들어간다",
+      "우측으로 역방향으로 돈다",
+      "이미 돌고 있는 차에게 양보한다",
+      "중앙에 정차한다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "적색 신호에서 우회전이 허용되는 조건에 가까운 것은?",
+    "choices": [
+      "보행자가 있어도 빠르게 통과할 때",
+      "정지 없이 바로 돌 때",
+      "좌회전 차로에서 돌 때",
+      "일시정지 후 다른 교통에 방해가 없을 때"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "보행 신호가 녹색일 때 우회전 차량은?",
+    "choices": [
+      "횡단 보행자가 없으면 진행할 수 있지만 보행자를 우선한다",
+      "보행 신호와 관계없이 가속한다",
+      "보도 위로 돌아 나간다",
+      "경적으로 보행자를 멈추게 한다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "어린이 통학버스가 멈춤 표시를 하고 정차했을 때?",
+    "choices": [
+      "옆 차로로 빠르게 추월한다",
+      "일시정지하고 추월하지 않는다",
+      "경적을 울리고 지나간다",
+      "갓길로 앞지른다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "운전 중 손에 들고 휴대전화를 쓰는 행위는?",
+    "choices": [
+      "시속 20km 아래에서는 허용된다",
+      "스피커만 아니면 허용된다",
+      "금지된다",
+      "신호 대기 중에만 항상 허용된다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "운전 중 영상 화면을 시청하는 행위는?",
+    "choices": [
+      "항상 허용된다",
+      "동승자가 없으면 허용된다",
+      "낮에만 허용된다",
+      "내비게이션 안내 등 예외를 빼고 금지된다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "승용차 타이어 홈이 마모 한계에 가까운 깊이는?",
+    "choices": [
+      "1.6mm",
+      "5mm",
+      "10mm",
+      "0.1mm"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "빗길에서 앞차와의 안전거리는?",
+    "choices": [
+      "맑은 날과 같게 둔다",
+      "맑은 날보다 더 길게 둔다",
+      "범퍼가 닿을 만큼 붙인다",
+      "경적으로 대신한다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "물에 뜬 듯 조향이 되지 않는 수막현상이 생기면?",
+    "choices": [
+      "급가속하여 물을 벗어난다",
+      "급제동만 반복한다",
+      "속도를 낮추고 핸들을 급하게 꺾지 않는다",
+      "상향등을 켠다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "눈길이나 빙판에서는?",
+    "choices": [
+      "고단 기어로 빠르게 달린다",
+      "타이어 공기를 완전히 뺀다",
+      "안전거리를 줄인다",
+      "급가속·급제동·급핸들을 피한다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "야간에 마주 오는 차가 있을 때 전조등은?",
+    "choices": [
+      "하향으로 바꾼다",
+      "상향을 유지한다",
+      "모두 끈다",
+      "안개등만 깜빡인다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "터널에 들어가기 전에는?",
+    "choices": [
+      "모든 등을 끈다",
+      "전조등을 켠다",
+      "상향등만 켠다",
+      "실내등만 켠다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "터널 안에서의 앞지르기는?",
+    "choices": [
+      "점선이면 항상 가능하다",
+      "속도만 높으면 가능하다",
+      "금지되는 것이 원칙이다",
+      "경적을 울리면 가능하다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "고속도로 갓길 통행은?",
+    "choices": [
+      "추월용으로 허용된다",
+      "버스만 허용된다",
+      "야간에만 허용된다",
+      "고장 등 부득이한 경우가 아니면 금지된다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "고속도로에 합류할 때는?",
+    "choices": [
+      "가속차로에서 속도를 맞춘 뒤 본선 차에 양보하며 들어간다",
+      "본선 차를 밀어내고 들어간다",
+      "정지한 채 본선에 바로 끼어든다",
+      "갓길로 역주행해 들어간다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "교차로 앞이 막혀 빠져나가지 못할 때?",
+    "choices": [
+      "일단 들어가 기다린다",
+      "교차로에 진입하지 않는다",
+      "중앙에 차를 세운다",
+      "경적을 울리며 밀고 간다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "비보호 좌회전 표시가 있는 교차로에서 좌회전은?",
+    "choices": [
+      "적색 신호에서 한다",
+      "보행자가 많아도 가속해 한다",
+      "녹색 신호에서 맞은편 직진 차량이 없을 때 한다",
+      "언제든 우선해 한다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "유턴은?",
+    "choices": [
+      "실선 중앙선 어디서나 한다",
+      "횡단 보행자가 있어도 먼저 한다",
+      "적색 신호에서 항상 한다",
+      "허용 구간에서 다른 교통에 방해되지 않을 때 한다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "백색 점선 차선은?",
+    "choices": [
+      "안전을 확인하면 차로를 바꿀 수 있다",
+      "절대 넘을 수 없다",
+      "주차선이다",
+      "보행자 전용선이다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "백색 실선 차선은?",
+    "choices": [
+      "언제든 넘어가도 된다",
+      "함부로 차로를 바꾸면 안 된다",
+      "중앙선이다",
+      "주정차 허용선이다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "황색 실선 중앙선은?",
+    "choices": [
+      "추월하려고 언제든 넘는다",
+      "버스 전용선이다",
+      "넘어서 반대 차로로 가면 안 된다",
+      "주차 허용선이다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "정지 신호가 켜지면 차는?",
+    "choices": [
+      "교차로 한가운데 멈춘다",
+      "횡단보도 위에 멈춘다",
+      "정지선을 넘어 멈춘다",
+      "정지선 직전에 멈춘다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "일시정지 표지가 있는 곳에서는?",
+    "choices": [
+      "정지선에서 일단 완전히 멈춘 뒤 진행한다",
+      "속도만 살짝 줄이면 된다",
+      "경적을 울리고 지나간다",
+      "표지를 무시해도 된다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "서행 표지가 뜻하는 속도는?",
+    "choices": [
+      "제한속도의 두 배",
+      "즉시 멈출 수 있을 정도의 느린 속도",
+      "고속도로 최고속도",
+      "시속 100km"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "우리나라 자동차의 통행 방향은?",
+    "choices": [
+      "도로의 왼쪽",
+      "중앙선 위",
+      "도로의 오른쪽",
+      "보도"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "이면도로에서 보행자가 있을 때?",
+    "choices": [
+      "경적으로 보행자를 내쫓는다",
+      "보도 위로 주행한다",
+      "속도를 높여 통과한다",
+      "보행자를 우선하고 서행한다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "주차장이나 골목에서 차도로 나올 때는?",
+    "choices": [
+      "일시정지하여 좌우를 확인한다",
+      "가속하여 바로 합류한다",
+      "상향등을 켜고 나온다",
+      "후진등으로 직진한다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "경음기는?",
+    "choices": [
+      "신호 대기마다 울린다",
+      "위험을 막을 필요가 있을 때 외에는 함부로 울리지 않는다",
+      "인사 대신 계속 울린다",
+      "야간에는 반드시 계속 울린다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "이륜차 운전자와 동승자의 헬멧은?",
+    "choices": [
+      "운전자만 쓰면 된다",
+      "시내에서는 쓰지 않아도 된다",
+      "둘 다 착용해야 한다",
+      "색깔만 맞으면 벗어도 된다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "6세 미만 어린이를 차에 태울 때?",
+    "choices": [
+      "어른 무릎 위가 원칙이다",
+      "화물칸에 태운다",
+      "안전띠 없이 앞좌석에 세운다",
+      "체격에 맞는 보호장구를 사용한다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "사고를 내 사람이 다쳤으면 가장 먼저 할 일은?",
+    "choices": [
+      "사상자를 구호하고 필요한 신고를 한다",
+      "즉시 현장을 떠난다",
+      "번호판을 가린다",
+      "합의 전에는 119에 알리지 않는다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "사고 후 필요한 조치 없이 현장을 벗어나면?",
+    "choices": [
+      "접촉만이면 책임이 없다",
+      "도주 등으로 무겁게 다스려질 수 있다",
+      "보험이 있으면 떠나도 된다",
+      "주간에는 허용된다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "음주 측정 요구에 정당한 이유 없이 따르지 않으면?",
+    "choices": [
+      "벌점이 없다",
+      "측정은 선택 사항이다",
+      "면허가 취소될 수 있다",
+      "동승자가 대신할 수 있다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "운전할 때 운전면허증은?",
+    "choices": [
+      "집에 두면 된다",
+      "사진만 휴대전화에 있으면 항상 충분하다",
+      "동승자 면허로 대신한다",
+      "지니고 있어야 한다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "무면허 운전은?",
+    "choices": [
+      "금지된다",
+      "짧은 거리면 허용된다",
+      "가족 차만 허용된다",
+      "주간에만 허용된다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "1종 보통 면허로 운전할 수 있는 화물자동차에 가까운 범위는?",
+    "choices": [
+      "적재중량 제한 없이 모든 화물차",
+      "적재중량 12톤 미만",
+      "승용차만",
+      "이륜차만"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "2종 보통 면허로 운전할 수 있는 승합자동차에 가까운 범위는?",
+    "choices": [
+      "승차정원 45인 대형버스",
+      "모든 노선버스",
+      "승차정원 10인 이하",
+      "견인차만"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "연습면허로 도로에서 연습할 때?",
+    "choices": [
+      "혼자 고속도로를 달린다",
+      "야간에만 혼자 탄다",
+      "면허증 없이 연습한다",
+      "조건을 갖춘 지도자가 함께 타야 한다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "경찰관의 수신호와 신호등이 다를 때?",
+    "choices": [
+      "수신호를 따른다",
+      "신호등만 따른다",
+      "경적이 큰 차를 따른다",
+      "둘 다 무시한다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "앞차와의 안전거리란?",
+    "choices": [
+      "범퍼가 거의 닿는 거리",
+      "앞차가 갑자기 멈춰도 부딪히지 않을 거리",
+      "차 한 대의 길이로 고정된 거리",
+      "경적으로 유지하는 거리"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "고속도로 1차로의 역할에 가까운 것은?",
+    "choices": [
+      "가장 느린 차의 주행 차로",
+      "주정차 차로",
+      "앞지르기 차로",
+      "보행 차로"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "고속 주행 중 차가 고장 나면?",
+    "choices": [
+      "본선 한가운데 둔다",
+      "문을 잠그고 차 안에만 있는다",
+      "후진하여 나간다",
+      "가능하면 갓길로 옮기고 후방에 표지를 세운다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "고속도로 고장 표지는 야간에 차 뒤 어느 정도에 세우나?",
+    "choices": [
+      "100미터보다 더 멀리, 약 200미터 후방",
+      "바로 뒤 1미터",
+      "차 지붕 위",
+      "앞쪽 10미터"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "승객이 타고 내릴 때 문을 열기 전에는?",
+    "choices": [
+      "확인 없이 바로 연다",
+      "뒤쪽 자전거와 오토바이를 확인한다",
+      "주행 중에 연다",
+      "중앙선 쪽으로만 연다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "화물칸에 사람을 정원 없이 태우는 것은?",
+    "choices": [
+      "짧은 거리면 항상 허용된다",
+      "헬멧만 있으면 허용된다",
+      "금지된다",
+      "낮에는 허용된다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "실은 화물은?",
+    "choices": [
+      "문 밖으로 걸치면 된다",
+      "번호판을 가려도 된다",
+      "끈 없이 쌓아도 된다",
+      "떨어지거나 날리지 않게 고정한다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "번호판이 가려지거나 식별되지 않게 하는 것은?",
+    "choices": [
+      "금지된다",
+      "장식 목적에는 허용된다",
+      "야간에만 허용된다",
+      "신차에는 의무가 없다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "두 대 이상이 신호를 무시하고 무리하게 질주하는 행위는?",
+    "choices": [
+      "취미 활동으로 허용된다",
+      "공동위험행위로 금지된다",
+      "고속도로에서만 허용된다",
+      "경광등만 있으면 허용된다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "신호 위반과 급제동 등을 반복해 위협하는 운전은?",
+    "choices": [
+      "방어운전이다",
+      "초보에게만 금지된다",
+      "난폭운전으로 금지된다",
+      "주간에만 허용된다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "일부러 차를 붙여 위협하는 보복운전은?",
+    "choices": [
+      "민사 문제만 된다",
+      "경적이 없으면 허용된다",
+      "접촉이 없으면 항상 괜찮다",
+      "위험한 범죄 운전이다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "스쿨존에서 어린이를 다치게 하는 사고는?",
+    "choices": [
+      "일반 도로보다 무겁게 다스려질 수 있다",
+      "벌칙이 없다",
+      "야간에는 책임이 줄어든다",
+      "제한속도와 관계없다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "노인 보호구역·장애인 보호구역의 제한속도에 가까운 것은?",
+    "choices": [
+      "시속 70km",
+      "시속 30km",
+      "시속 100km",
+      "제한 없음"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "횡단보도 앞에서 신호가 바뀌기 전이라도 보행자가 건너고 있으면?",
+    "choices": [
+      "틈으로 빠져나간다",
+      "경적으로 뛰어가게 한다",
+      "보행자가 다 건널 때까지 기다린다",
+      "보도 위로 우회한다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "오르막 경사로에 주차할 때 도움이 되는 조치는?",
+    "choices": [
+      "중립에 두고 떠난다",
+      "시동을 켠 채 둔다",
+      "중앙선 위에 세운다",
+      "바퀴에 고임목을 받친다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "비가 올 때 제동거리는?",
+    "choices": [
+      "길어진다",
+      "짧아진다",
+      "변하지 않는다",
+      "없어진다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "앞지르기 금지 장소로 알맞은 것은?",
+    "choices": [
+      "충분히 넓은 직선 점선 구간",
+      "다리 위",
+      "가속차로 끝",
+      "주차장 출구의 정지선"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "차로가 줄어드는 곳에서는?",
+    "choices": [
+      "끝까지 가속해 끼어든다",
+      "실선을 넘어 역주행한다",
+      "미리 방향을 알리고 양보하며 합류한다",
+      "갓길에 정차해 기다린다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "일방통행 도로에서는?",
+    "choices": [
+      "짧게는 역주행해도 된다",
+      "중앙으로만 간다",
+      "보행자 신호를 차가 따른다",
+      "지정된 방향으로만 간다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "후진할 때는?",
+    "choices": [
+      "후방을 직접 확인하고 천천히 간다",
+      "거울만 보고 빠르게 간다",
+      "경적만 울리면 된다",
+      "후진등을 끄고 간다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "제동등의 색깔은?",
+    "choices": [
+      "청색",
+      "적색",
+      "녹색",
+      "백색"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "후진등의 색깔은?",
+    "choices": [
+      "적색",
+      "청색",
+      "백색",
+      "녹색"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "방향지시등의 색깔은?",
+    "choices": [
+      "청색",
+      "녹색",
+      "자주색",
+      "황색"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "철길 경보기가 울리는 동안에는?",
+    "choices": [
+      "건널목에 들어가지 않는다",
+      "빠르게 뛰어들듯 통과한다",
+      "차단기 앞에서 유턴하여 선로로 간다",
+      "경적에 맞춰 지나간다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "건널목 안에서 차가 멈췄으면?",
+    "choices": [
+      "차 안에 그대로 있는다",
+      "사람을 먼저 대피시키고 열차를 알릴 방법을 찾는다",
+      "차단기를 더 내린다",
+      "라디오 음량을 높인다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "좌회전 전용 신호가 따로 있으면?",
+    "choices": [
+      "적색에도 같이 좌회전한다",
+      "직진 차보다 항상 먼저 돈다",
+      "그 신호가 켜졌을 때 좌회전한다",
+      "아무 차로에서 돈다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "직진 신호에서 좌회전 차가 직진 차와 겹치면?",
+    "choices": [
+      "좌회전 차가 항상 우선한다",
+      "큰 차가 우선한다",
+      "늦게 온 차가 우선한다",
+      "직진 차의 진행을 방해하지 않는다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "안전지대 주변의 주정차는?",
+    "choices": [
+      "정해진 거리 안에서는 금지된다",
+      "항상 허용된다",
+      "이륜차만 금지된다",
+      "야간에만 허용된다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "도로 한가운데 안전지대는?",
+    "choices": [
+      "추월 차로이다",
+      "보행자 등이 피하는 곳으로 차가 들어가면 안 된다",
+      "주차 공간이다",
+      "유턴 대기 장소이다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "어린이 보호구역에서 주정차는?",
+    "choices": [
+      "어디서나 5분은 된다",
+      "학부모 차만 항상 된다",
+      "지정된 곳 등이 아니면 금지되는 경우가 많다",
+      "횡단보도 위가 가장 안전하다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "신호등이 고장난 교차로에서는?",
+    "choices": [
+      "먼저 보는 차가 전속력으로 지나간다",
+      "경적이 큰 차가 우선한다",
+      "모든 차가 동시에 출발한다",
+      "일단 서행하거나 일시정지하고 다른 차에 주의한다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "license",
+    "prompt": "동승자가 안전띠를 매지 않았을 때 운전자는?",
+    "choices": [
+      "매도록 확인하고 출발하는 것이 맞다",
+      "뒷좌석은 보아도 된다",
+      "시내에서만 예외이다",
+      "에어백이 있으면 필요 없다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "license",
+    "prompt": "교차로 꼬리물기가 위험한 이유는?",
+    "choices": [
+      "연료가 절약되기 때문이다",
+      "다른 방향의 차를 막기 때문이다",
+      "신호가 더 빨라지기 때문이다",
+      "보행자가 우선권을 잃기 때문이다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "license",
+    "prompt": "야간 무등화 주행은?",
+    "choices": [
+      "배터리를 아껴 바람직하다",
+      "안개에만 해당한다",
+      "다른 차가 발견하기 어려워 위험하다",
+      "시내에서는 의무가 없다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "license",
+    "prompt": "보행자가 도로를 비스듬히 건너더라도 운전자는?",
+    "choices": [
+      "경적을 울리면 책임이 없다",
+      "횡단보도가 아니면 가속해도 된다",
+      "어린이만 보호하면 된다",
+      "보행자를 보호할 주의 의무가 있다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "OSI 7계층을 아래에서부터 바르게 나열한 것은?",
+    "choices": [
+      "물리-데이터링크-네트워크-전송-세션-표현-응용",
+      "물리-네트워크-전송-데이터링크-세션-응용-표현",
+      "전송-네트워크-물리-세션-표현-응용-데이터링크",
+      "응용-표현-세션-네트워크-전송-물리-데이터링크"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "IP 주소로 경로를 정하는 장비에 가장 가까운 것은?",
+    "choices": [
+      "L2 스위치",
+      "라우터",
+      "리피터",
+      "허브"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "MAC 주소를 주로 다루는 계층은?",
+    "choices": [
+      "네트워크 계층",
+      "전송 계층",
+      "데이터 링크 계층",
+      "응용 계층"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "신뢰성 있는 연결을 제공하는 전송 계층 프로토콜은?",
+    "choices": [
+      "UDP",
+      "IP",
+      "ARP",
+      "TCP"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "연결 설정 없이 데이터그램을 보내는 프로토콜은?",
+    "choices": [
+      "UDP",
+      "TCP",
+      "FTP",
+      "SMTP"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "TCP 연결을 시작할 때 쓰는 절차는?",
+    "choices": [
+      "2단계 잠금",
+      "3방향 핸드셰이크",
+      "토큰 패싱",
+      "폴링"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "웹 문서 전송에 흔히 쓰이는 응용 계층 프로토콜은?",
+    "choices": [
+      "ICMP",
+      "ARP",
+      "HTTP",
+      "UDP"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "HTTPS가 기본적으로 사용하는 포트는?",
+    "choices": [
+      "80",
+      "21",
+      "25",
+      "443"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "도메인 이름을 IP 주소로 바꿔 주는 서비스는?",
+    "choices": [
+      "DNS",
+      "DHCP",
+      "NAT",
+      "ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "호스트에 IP 주소를 자동으로 빌려 주는 프로토콜은?",
+    "choices": [
+      "DNS",
+      "DHCP",
+      "FTP",
+      "SMTP"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "IP 주소로 MAC 주소를 알아낼 때 쓰는 프로토콜은?",
+    "choices": [
+      "ICMP",
+      "SMTP",
+      "ARP",
+      "POP3"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "ping에 쓰이는 프로토콜은?",
+    "choices": [
+      "FTP",
+      "Telnet",
+      "SNMP만",
+      "ICMP"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "IPv4 주소의 길이는?",
+    "choices": [
+      "32비트",
+      "128비트",
+      "48비트",
+      "16비트"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "IPv6 주소의 길이는?",
+    "choices": [
+      "32비트",
+      "128비트",
+      "64비트",
+      "256비트"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "서브넷 마스크의 역할은?",
+    "choices": [
+      "포트를 암호화한다",
+      "MAC 주소를 만든다",
+      "네트워크 부분과 호스트 부분을 구분한다",
+      "파일을 압축한다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "사설 주소를 공인 주소로 바꿔 내보내는 기술은?",
+    "choices": [
+      "DNS",
+      "ARP",
+      "VLAN",
+      "NAT"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "방화벽의 기본 역할에 가까운 것은?",
+    "choices": [
+      "허용할 트래픽과 막을 트래픽을 가른다",
+      "하드디스크를 미러링한다",
+      "소스 코드를 컴파일한다",
+      "CPU 스케줄을 바꾼다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "대칭키 암호의 특징은?",
+    "choices": [
+      "공개키로만 복호화한다",
+      "암호화와 복호화에 같은 키를 쓴다",
+      "키 없이 해시만 되돌린다",
+      "항상 전자서명만 만든다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "공개키로 암호화한 데이터를 푸는 키는?",
+    "choices": [
+      "아무 공개키",
+      "해시값",
+      "대응되는 개인키",
+      "세션 쿠키"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "전자서명을 만들 때 서명자가 쓰는 키는?",
+    "choices": [
+      "수신자의 개인키",
+      "공유 해시",
+      "MAC 주소",
+      "자신의 개인키"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "해시 함수의 목적에 가까운 것은?",
+    "choices": [
+      "데이터의 무결성을 확인한다",
+      "암호문을 원래 문장으로 되돌린다",
+      "IP를 자동 할당한다",
+      "프로세스를 스케줄한다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "기밀성, 무결성, 가용성을 묶는 말은?",
+    "choices": [
+      "ACID",
+      "CIA 삼요소",
+      "SOLID",
+      "MVC"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "그 사람이 맞는지 확인하는 것은?",
+    "choices": [
+      "인가",
+      "정규화",
+      "인증",
+      "컴파일"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "인증된 사용자에게 권한을 주는 것은?",
+    "choices": [
+      "인증",
+      "단편화",
+      "링킹",
+      "인가"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "입력값으로 SQL 문을 조작하는 공격은?",
+    "choices": [
+      "SQL 인젝션",
+      "XSS",
+      "CSRF",
+      "DDoS만"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "SQL 인젝션을 줄이는 방법으로 알맞은 것은?",
+    "choices": [
+      "입력을 그대로 이어 붙인다",
+      "준비된 구문과 파라미터를 쓴다",
+      "관리자 계정을 공유한다",
+      "오류 메시지를 자세히 보여 준다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "웹 페이지에 악성 스크립트를 심는 공격은?",
+    "choices": [
+      "정규화",
+      "패깅",
+      "XSS",
+      "스풀링"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "로그인된 사용자의 권한으로 요청을 위조하는 공격은?",
+    "choices": [
+      "단편화",
+      "교착 상태",
+      "스래싱",
+      "CSRF"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "전송 구간을 암호화하는 프로토콜은?",
+    "choices": [
+      "TLS",
+      "FTP",
+      "Telnet",
+      "ARP"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "트랜잭션이 모두 반영되거나 모두 취소되는 성질은?",
+    "choices": [
+      "고립성",
+      "원자성",
+      "지속성",
+      "응집도"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "동시에 실행되는 트랜잭션이 서로 방해하지 않게 하는 성질은?",
+    "choices": [
+      "원자성",
+      "캡슐화",
+      "고립성",
+      "상속"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "트랜잭션의 ACID에 들어가지 않는 것은?",
+    "choices": [
+      "원자성",
+      "일관성",
+      "지속성",
+      "가시성"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "작업을 확정하는 SQL 명령은?",
+    "choices": [
+      "COMMIT",
+      "ROLLBACK만",
+      "DROP",
+      "ALTER"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "테이블을 만드는 명령이 속하는 분류는?",
+    "choices": [
+      "DML",
+      "DDL",
+      "DCL",
+      "TCL"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "행을 추가·수정·삭제·조회하는 명령이 속하는 분류는?",
+    "choices": [
+      "DDL",
+      "DCL",
+      "DML",
+      "암호화"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "COMMIT과 ROLLBACK이 속하는 분류로 가장 알맞은 것은?",
+    "choices": [
+      "DDL",
+      "DML",
+      "DCL",
+      "TCL"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "기본키의 성질로 알맞은 것은?",
+    "choices": [
+      "각 행을 유일하게 구분하고 널이면 안 된다",
+      "중복을 허용한다",
+      "다른 테이블의 행만 가리킨다",
+      "항상 널이다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "다른 테이블의 기본키를 가리키는 키는?",
+    "choices": [
+      "슈퍼키만",
+      "외래키",
+      "대리 해시",
+      "인덱스 리프"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "유일하면서 더 줄이면 유일성이 깨지는 키는?",
+    "choices": [
+      "외래키",
+      "뷰",
+      "후보키",
+      "트리거"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "제1정규형이 요구하는 것은?",
+    "choices": [
+      "이행 종속 제거",
+      "다치 종속 제거",
+      "조인 제거",
+      "속성 값이 더 나뉘지 않는 원자값일 것"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "제2정규형에서 제거하는 종속은?",
+    "choices": [
+      "부분 함수 종속",
+      "이행 함수 종속",
+      "조인 종속",
+      "포함 종속만"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "제3정규형에서 제거하는 종속은?",
+    "choices": [
+      "부분 함수 종속만",
+      "이행 함수 종속",
+      "다치 종속만",
+      "조인 종속만"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "정규화의 주된 목적은?",
+    "choices": [
+      "테이블을 무조건 하나로 합친다",
+      "인덱스를 모두 없앤다",
+      "갱신 이상을 줄이고 중복을 낮춘다",
+      "널을 모두 0으로 바꾼다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "데이터를 지울 때 의도하지 않은 정보까지 사라지는 이상은?",
+    "choices": [
+      "삽입 이상",
+      "교착",
+      "스래싱",
+      "삭제 이상"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "인덱스를 두면 보통 얻는 이점은?",
+    "choices": [
+      "검색이 빨라질 수 있다",
+      "모든 갱신이 항상 빨라진다",
+      "디스크가 줄어들지 않는다",
+      "정규화가 끝난다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "저장된 질의처럼 보이는 가상 테이블은?",
+    "choices": [
+      "인덱스",
+      "뷰",
+      "트리거",
+      "클러스터만"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "그룹으로 묶기 전에 행을 거르는 구는?",
+    "choices": [
+      "HAVING",
+      "ORDER BY",
+      "WHERE",
+      "UNION"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "그룹을 만든 뒤 그룹을 거르는 구는?",
+    "choices": [
+      "WHERE",
+      "SELECT 별칭만",
+      "FROM",
+      "HAVING"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "양쪽 테이블에서 조건이 맞는 행만 남기는 조인은?",
+    "choices": [
+      "내부 조인",
+      "외부의 왼쪽 전부",
+      "교차 조인만",
+      "셀프 복제"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "널인지 확인할 때 알맞은 조건은?",
+    "choices": [
+      "= NULL",
+      "IS NULL",
+      "== NULL",
+      "EQUALS NULL"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "COUNT(열)이 COUNT(*)와 다른 점은?",
+    "choices": [
+      "항상 더 큰 값을 낸다",
+      "중복만 센다",
+      "그 열이 널인 행은 세지 않는다",
+      "문자열만 센다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "데이터베이스 3단계 스키마에 없는 것은?",
+    "choices": [
+      "외부 스키마",
+      "개념 스키마",
+      "내부 스키마",
+      "네트워크 스키마"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "저장 구조가 바뀌어도 논리 구조가 영향을 덜 받는 성질은?",
+    "choices": [
+      "데이터 독립성",
+      "결합도",
+      "응집도",
+      "다형성"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "스택에서 자료를 꺼내는 순서는?",
+    "choices": [
+      "먼저 넣은 것이 먼저 나온다",
+      "나중에 넣은 것이 먼저 나온다",
+      "가운데 것이 먼저 나온다",
+      "무작위이다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "큐에서 자료를 꺼내는 순서는?",
+    "choices": [
+      "나중에 넣은 것이 먼저 나온다",
+      "큰 값만 나온다",
+      "먼저 넣은 것이 먼저 나온다",
+      "홀수 인덱스만 나온다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "정렬된 배열에서 이진 탐색의 평균 시간에 가까운 것은?",
+    "choices": [
+      "O(n^2)",
+      "O(2^n)",
+      "O(n!)",
+      "O(log n)"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "버블 정렬의 최악 시간에 가까운 것은?",
+    "choices": [
+      "O(n^2)",
+      "O(log n)",
+      "O(1)",
+      "O(n)"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "퀵 정렬의 평균 시간에 가까운 것은?",
+    "choices": [
+      "O(n^2)만",
+      "O(n log n)",
+      "O(n)",
+      "O(1)"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "해시 테이블 검색의 평균 시간에 가까운 것은?",
+    "choices": [
+      "O(n log n)",
+      "O(n^2)",
+      "O(1)",
+      "O(2^n)"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "이진 탐색 트리의 중위 순회 결과는?",
+    "choices": [
+      "레벨 순서",
+      "역순 후위만",
+      "무작위",
+      "키의 오름차순"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "너비 우선 탐색에 주로 쓰는 자료구조는?",
+    "choices": [
+      "큐",
+      "스택",
+      "힙만",
+      "해시만"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "깊이 우선 탐색에 주로 쓰는 자료구조는?",
+    "choices": [
+      "큐만",
+      "스택 또는 재귀",
+      "연결 리스트의 꼬리만",
+      "배열의 맨 앞만"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "프로세스와 스레드의 차이로 알맞은 것은?",
+    "choices": [
+      "스레드마다 항상 다른 실행 파일을 연다",
+      "프로세스는 스택을 공유한다",
+      "스레드는 한 프로세스 안에서 자원을 공유한다",
+      "스레드는 주소 공간이 전부 분리된다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "교착 상태의 네 조건에 들어가지 않는 것은?",
+    "choices": [
+      "상호 배제",
+      "점유와 대기",
+      "환형 대기",
+      "선점 가능"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "교착 상태를 피하려고 안전 순서를 검사하는 방법은?",
+    "choices": [
+      "은행원 알고리즘",
+      "라운드 로빈",
+      "에이징",
+      "페이징"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "우선순위가 낮아 계속 실행되지 못하는 현상은?",
+    "choices": [
+      "교착",
+      "기아",
+      "단편화",
+      "스래싱"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "시간 할당량마다 CPU를 넘기는 스케줄링은?",
+    "choices": [
+      "FCFS",
+      "비선점 SJF",
+      "라운드 로빈",
+      "FIFO 디스크"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "FCFS 스케줄링의 특징은?",
+    "choices": [
+      "남은 시간이 짧은 것을 항상 고른다",
+      "우선순위를 매 순간 바꾼다",
+      "페이지 폴트만 처리한다",
+      "먼저 도착한 프로세스를 끝까지 실행하는 비선점 방식이다"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "프로세스 실행 정보를 저장하고 다른 프로세스로 바꾸는 것은?",
+    "choices": [
+      "문맥 교환",
+      "링킹",
+      "정규화",
+      "토큰화"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "가상 메모리의 설명으로 알맞은 것은?",
+    "choices": [
+      "레지스터를 없앤다",
+      "물리 메모리보다 큰 주소 공간을 쓸 수 있게 한다",
+      "디스크를 사용하지 않는다",
+      "페이징을 금지한다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "고정 크기 블록으로 메모리를 나누는 방식은?",
+    "choices": [
+      "세그먼테이션",
+      "세그먼트만의 가변 분할",
+      "페이징",
+      "버디만"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "페이징에서 생기기 쉬운 단편화는?",
+    "choices": [
+      "외부 단편화만",
+      "파일 단편화만",
+      "네트워크 단편화",
+      "내부 단편화"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "페이지 폴트가 너무 많아 처리보다 교체에 시간이 가는 현상은?",
+    "choices": [
+      "스래싱",
+      "교착",
+      "기아",
+      "정규화"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "임계 구역에 대한 설명으로 알맞은 것은?",
+    "choices": [
+      "모든 프로세스가 동시에 실행해야 하는 부분이다",
+      "한 번에 하나의 프로세스만 실행해야 하는 부분이다",
+      "컴파일러의 어휘 분석 단계이다",
+      "디스크의 부트 섹터이다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "상호 배제를 위한 잠금에 가까운 것은?",
+    "choices": [
+      "페이지 테이블",
+      "심볼 테이블",
+      "뮤텍스",
+      "뷰"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "세마포어 연산으로 짝을 이루는 것은?",
+    "choices": [
+      "GET과 POST",
+      "PUSH와 ENQUEUE",
+      "GRANT와 SELECT",
+      "P와 V"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "한 줄씩 바로 실행하는 방식에 가까운 것은?",
+    "choices": [
+      "인터프리터",
+      "링커",
+      "로더만",
+      "어셈블러의 매크로"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "같은 이름이라도 매개변수가 다르면 구분되는 것은?",
+    "choices": [
+      "오버라이딩",
+      "오버로딩",
+      "캡슐화",
+      "상속"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "부모 클래스의 메서드를 자식이 다시 정의하는 것은?",
+    "choices": [
+      "오버로딩",
+      "정규화",
+      "오버라이딩",
+      "단편화"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "데이터와 메서드를 묶고 내부를 숨기는 것은?",
+    "choices": [
+      "상속",
+      "다형성만",
+      "추상화만",
+      "캡슐화"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "같은 메시지에 객체가 다르게 응답할 수 있는 성질은?",
+    "choices": [
+      "다형성",
+      "원자성",
+      "지속성",
+      "결합도"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "자바에서 클래스 상속에 대한 설명으로 알맞은 것은?",
+    "choices": [
+      "클래스를 여러 개 상속해야 한다",
+      "클래스는 하나만 상속하고 인터페이스는 여러 개 구현할 수 있다",
+      "인터페이스는 구현할 수 없다",
+      "추상 클래스는 객체를 바로 만든다"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "결합도가 가장 강한 것은?",
+    "choices": [
+      "자료 결합도",
+      "스탬프 결합도",
+      "내용 결합도",
+      "제어 결합도"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "응집도가 가장 높은 것은?",
+    "choices": [
+      "우연적 응집",
+      "논리적 응집",
+      "시간적 응집",
+      "기능적 응집"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "요구사항 변경이 잦을 때 순차 단계만 고집하는 모델의 약점은?",
+    "choices": [
+      "앞 단계로 돌아가기 어렵다",
+      "고객 참여가 너무 잦다",
+      "문서가 전혀 없다",
+      "반복이 필수이다"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "짧은 반복으로 동작하는 소프트웨어를 늘려 가는 방식은?",
+    "choices": [
+      "폭포수 한 번 통과",
+      "애자일",
+      "빅뱅 통합만",
+      "코드 앤 픽스만"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "사용자가 시스템으로 이루려는 기능을 그리는 UML은?",
+    "choices": [
+      "배치 다이어그램만",
+      "컴포넌트 내부 코드",
+      "유스케이스 다이어그램",
+      "패킷 캡처"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "클래스의 속성과 관계를 그리는 UML은?",
+    "choices": [
+      "유스케이스만",
+      "활동의 시간만",
+      "상태의 네트워크",
+      "클래스 다이어그램"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "객체 사이의 메시지를 시간 순서로 그리는 UML은?",
+    "choices": [
+      "시퀀스 다이어그램",
+      "클래스 다이어그램",
+      "ERD",
+      "패키지 목록"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "개체, 속성, 관계를 나타내는 모델은?",
+    "choices": [
+      "OSI 모델",
+      "ER 모델",
+      "폭포수 모델",
+      "CIA 모델"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "명세만 보고 입력과 출력을 검사하는 테스트는?",
+    "choices": [
+      "화이트박스 테스트",
+      "코드 커버리지",
+      "블랙박스 테스트",
+      "변이 테스트만"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "내부 분기와 문장을 기준으로 검사하는 테스트는?",
+    "choices": [
+      "블랙박스 테스트",
+      "인수 테스트만",
+      "베타만",
+      "화이트박스 테스트"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "수정 뒤에 기존 기능이 깨지지 않았는지 다시 보는 테스트는?",
+    "choices": [
+      "회귀 테스트",
+      "설치 테스트만",
+      "알파의 반대",
+      "스트레스의 반대"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "하위 모듈 없이 상위 모듈을 시험할 때 하위를 대신하는 것은?",
+    "choices": [
+      "드라이버",
+      "스텁",
+      "링커",
+      "로더"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "상위 모듈 없이 하위를 시험할 때 상위를 대신하는 것은?",
+    "choices": [
+      "스텁",
+      "스캐너",
+      "드라이버",
+      "파서"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "인스턴스를 하나만 두고 공유하는 패턴은?",
+    "choices": [
+      "전략",
+      "옵서버",
+      "팩토리만",
+      "싱글턴"
+    ],
+    "answer": 3
+  },
+  {
+    "domain": "engineer",
+    "prompt": "상태 변화를 여러 객체에 알리는 패턴은?",
+    "choices": [
+      "옵서버",
+      "싱글턴",
+      "어댑터",
+      "파사드"
+    ],
+    "answer": 0
+  },
+  {
+    "domain": "engineer",
+    "prompt": "화면, 데이터, 제어를 나누는 구조는?",
+    "choices": [
+      "RAID",
+      "MVC",
+      "NAT",
+      "OSI"
+    ],
+    "answer": 1
+  },
+  {
+    "domain": "engineer",
+    "prompt": "RAID 1에 가까운 설명은?",
+    "choices": [
+      "패리티 없이 속도만 위해 쪼갠다",
+      "테이프에만 저장한다",
+      "같은 데이터를 다른 디스크에 미러링한다",
+      "메모리를 페이징한다"
+    ],
+    "answer": 2
+  },
+  {
+    "domain": "engineer",
+    "prompt": "REST의 성격에 가까운 것은?",
+    "choices": [
+      "항상 세션 파일을 요구한다",
+      "UDP로만 동작한다",
+      "SQL로만 호출한다",
+      "서버가 클라이언트 상태를 요청 사이에 들고 있지 않다"
+    ],
+    "answer": 3
+  }
+]

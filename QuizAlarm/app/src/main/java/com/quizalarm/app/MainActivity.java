@@ -59,6 +59,8 @@ public class MainActivity extends AppCompatActivity {
         });
         list.setAdapter(adapter);
         findViewById(R.id.addButton).setOnClickListener(v -> openEdit(-1));
+        findViewById(R.id.noteButton).setOnClickListener(v ->
+                startActivity(new Intent(this, WrongNoteActivity.class)));
         requestNotificationPermission();
     }
 

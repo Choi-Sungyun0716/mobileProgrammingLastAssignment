@@ -2,12 +2,11 @@ package com.quizalarm.app;
 
 import android.content.Context;
 
-import java.util.Calendar;
-
 public class Domain {
     public static final String HISTORY = "history";
     public static final String TOEIC = "toeic";
     public static final String LICENSE = "license";
+    public static final String ENGINEER = "engineer";
 
     private Domain() {
     }
@@ -18,6 +17,9 @@ public class Domain {
         }
         if (LICENSE.equals(domain)) {
             return context.getString(R.string.license);
+        }
+        if (ENGINEER.equals(domain)) {
+            return context.getString(R.string.engineer);
         }
         return context.getString(R.string.history);
     }
