@@ -16,10 +16,13 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.Calendar;
 import java.util.Collections;
 import java.util.HashSet;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Locale;
+import java.util.Set;
 
 public class AppDatabase extends SQLiteOpenHelper {
     private static final String DB_NAME = "quiz_alarm.db";
@@ -317,10 +320,77 @@ public class AppDatabase extends SQLiteOpenHelper {
         getWritableDatabase().insert("attempts", null, values);
     }
 
-    public List<NoteRecord> getNoteRecords() {
+    public Set<String> getNoteDateKeys() {
+        Set<String> keys = new HashSet<>();
+        SQLiteDatabase db = getReadableDatabase();
+        try (Cursor cursor = db.rawQuery("SELECT fired_at FROM sessions WHERE fired_at>0", null)) {
+            Calendar calendar = Calendar.getInstance();
+            while (cursor.moveToNext()) {
+                calendar.setTimeInMillis(cursor.getLong(0));
+                keys.add(String.format(Locale.KOREA, "%04d-%02d-%02d",
+                        calendar.get(Calendar.YEAR),
+                        calendar.get(Calendar.MONTH) + 1,
+                        calendar.get(Calendar.DAY_OF_MONTH)));
+            }
+        }
+        return keys;
+    }
+
+    public boolean hasUndatedNotes() {
+        SQLiteDatabase db = getReadableDatabase();
+        try (Cursor cursor = db.rawQuery("SELECT 1 FROM sessions WHERE fired_at<=0 LIMIT 1", null)) {
+            return cursor.moveToFirst();
+        }
+    }
+
+    public void deleteNoteSession(long sessionId) {
+        SQLiteDatabase db = getWritableDatabase();
+        db.delete("attempts", "session_id=?", new String[]{String.valueOf(sessionId)});
+        db.delete("sessions", "id=?", new String[]{String.valueOf(sessionId)});
+    }
+
+    public void deleteNotesBetween(long startInclusive, long endExclusive) {
+        deleteNotesWhere("fired_at>=? AND fired_at<?",
+                new String[]{String.valueOf(startInclusive), String.valueOf(endExclusive)});
+    }
+
+    public void deleteUndatedNotes() {
+        deleteNotesWhere("fired_at<=0", null);
+    }
+
+    public void deleteAllNotes() {
+        SQLiteDatabase db = getWritableDatabase();
+        db.delete("attempts", null, null);
+        db.delete("sessions", null, null);
+    }
+
+    private void deleteNotesWhere(String selection, String[] args) {
+        SQLiteDatabase db = getWritableDatabase();
+        List<Long> ids = new ArrayList<>();
+        try (Cursor cursor = db.query("sessions", new String[]{"id"}, selection, args, null, null, null)) {
+            while (cursor.moveToNext()) {
+                ids.add(cursor.getLong(0));
+            }
+        }
+        for (Long id : ids) {
+            db.delete("attempts", "session_id=?", new String[]{String.valueOf(id)});
+            db.delete("sessions", "id=?", new String[]{String.valueOf(id)});
+        }
+    }
+
+    public List<NoteRecord> getNoteRecords(Long startInclusive, Long endExclusive) {
         List<QuizSession> sessions = new ArrayList<>();
         SQLiteDatabase db = getReadableDatabase();
-        try (Cursor cursor = db.query("sessions", null, null, null, null, null, "fired_at DESC, id DESC")) {
+        String selection = null;
+        String[] args = null;
+        if (startInclusive != null && endExclusive != null) {
+            selection = "fired_at>=? AND fired_at<?";
+            args = new String[]{String.valueOf(startInclusive), String.valueOf(endExclusive)};
+        } else if (startInclusive != null) {
+            selection = "fired_at<=?";
+            args = new String[]{String.valueOf(startInclusive)};
+        }
+        try (Cursor cursor = db.query("sessions", null, selection, args, null, null, "fired_at DESC, id DESC")) {
             while (cursor.moveToNext()) {
                 sessions.add(readSession(cursor));
             }
